@@ -1,21 +1,36 @@
-MIT License
+Copyright (c) 2026 T2 Educação S/A (CNPJ 24.970.216/0001-48).
+Todos os direitos reservados.
 
-Copyright (c) 2026 T2 Educação
+LICENÇA PROPRIETÁRIA
 
-Permission is hereby granted, free of charge, to any person obtaining a copy
-of this software and associated documentation files (the "Software"), to deal
-in the Software without restriction, including without limitation the rights
-to use, copy, modify, merge, publish, distribute, sublicense, and/or sell
-copies of the Software, and to permit persons to whom the Software is
-furnished to do so, subject to the following conditions:
+Este repositório, incluindo o código-fonte, o código-objeto, a documentação,
+os layouts, os textos, as imagens e os demais arquivos (o "Software"), é
+propriedade exclusiva da T2 Educação S/A e contém informação confidencial.
 
-The above copyright notice and this permission notice shall be included in all
-copies or substantial portions of the Software.
+1. Nenhuma licença é concedida. Sem autorização prévia e por escrito da T2
+   Educação S/A, é proibido usar, copiar, reproduzir, modificar, adaptar,
+   traduzir, distribuir, publicar, sublicenciar, vender, alugar ou fazer
+   engenharia reversa do Software, no todo ou em parte, por qualquer meio.
 
-THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
-IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,
-FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE
-AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
-LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
-OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
-SOFTWARE.
+2. O acesso ao Software é permitido apenas a colaboradores e prestadores de
+   serviço autorizados pela T2 Educação S/A, somente para executar trabalhos
+   para a própria T2 Educação S/A e enquanto durar essa autorização. Ter
+   acesso a este repositório não transfere nenhum direito sobre o Software.
+
+3. Ao fim da autorização, quem teve acesso deve apagar as cópias do Software
+   que estiverem sob seu controle e manter sigilo sobre o seu conteúdo.
+
+4. O SOFTWARE É FORNECIDO "NO ESTADO EM QUE SE ENCONTRA", SEM GARANTIA DE
+   QUALQUER TIPO, EXPRESSA OU IMPLÍCITA. A T2 EDUCAÇÃO S/A NÃO SE
+   RESPONSABILIZA POR QUALQUER DANO DECORRENTE DO USO DO SOFTWARE POR QUEM NÃO
+   TEM AUTORIZAÇÃO.
+
+5. O uso não autorizado sujeita o infrator às sanções civis e penais da Lei
+   nº 9.609/1998 (Lei de Software), da Lei nº 9.610/1998 (Lei de Direitos
+   Autorais) e da Lei nº 9.279/1996 (Lei de Propriedade Industrial).
+
+6. Esta licença é regida pelas leis da República Federativa do Brasil. Fica
+   eleito o foro da Comarca de São Paulo/SP para resolver qualquer questão
+   relacionada a ela.
+
+Pedidos de autorização: tecnologia@t2.com.br

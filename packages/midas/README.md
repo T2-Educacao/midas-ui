@@ -44,4 +44,4 @@ Comece por [`docs/index.md`](docs/index.md) e [`docs/instalacao.md`](docs/instal
 
 ## Licença
 
-MIT © T2 Educação
+Proprietária © T2 Educação S/A. Todos os direitos reservados. Veja o arquivo [LICENSE](LICENSE).
