@@ -12,11 +12,11 @@ export const cardVariants = cva(
   {
     variants: {
       size: {
-        sm: "gap-3 rounded-container [--card-p:var(--midas-space-3)]",
-        default: "gap-4 rounded-container [--card-p:var(--midas-space-4)]",
-        s: "gap-4 rounded-container [--card-p:var(--midas-space-6)]",
-        m: "gap-5 rounded-3xl [--card-p:var(--midas-space-8)]",
-        l: "gap-6 rounded-3xl [--card-p:var(--midas-space-10)]",
+        sm: "gap-3 rounded-container [--card-p:var(--midas-space-16)]",
+        default: "gap-4 rounded-container [--card-p:var(--midas-space-20)]",
+        s: "gap-4 rounded-container [--card-p:var(--midas-space-24)]",
+        m: "gap-5 rounded-3xl [--card-p:var(--midas-space-32)]",
+        l: "gap-6 rounded-3xl [--card-p:var(--midas-space-40)]",
       },
       layout: {
         vertical: "",

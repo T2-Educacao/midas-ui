@@ -107,14 +107,14 @@
   --midas-brand-content: #a9d5e8;
   --midas-brand-on-primary: #17232c;
   --midas-brand-primary: #a9d5e8;
-  --midas-chart-1: #00a6f4;
-  --midas-chart-2: #8e51ff;
-  --midas-chart-3: #00bc7d;
-  --midas-chart-4: #fe9a00;
-  --midas-chart-5: #36efc7;
-  --midas-chart-6: #fee575;
-  --midas-chart-7: #a9d5e8;
-  --midas-chart-8: #c2c8ce;
+  --midas-chart-1: #a9d5e8;
+  --midas-chart-2: #00a6f4;
+  --midas-chart-3: #8e51ff;
+  --midas-chart-4: #00bc7d;
+  --midas-chart-5: #fe9a00;
+  --midas-chart-6: #dc2626;
+  --midas-chart-7: #36efc7;
+  --midas-chart-8: #e17100;
   --midas-focus-halo-danger: #dc26263d;
   --midas-focus-halo-neutral: #f2f4f629;
 }
@@ -211,14 +211,14 @@
   --midas-brand-content: #007595;
   --midas-brand-on-primary: #17232c;
   --midas-brand-primary: #a9d5e8;
-  --midas-chart-1: #00a6f4;
-  --midas-chart-2: #8e51ff;
-  --midas-chart-3: #00bc7d;
-  --midas-chart-4: #fe9a00;
-  --midas-chart-5: #007595;
+  --midas-chart-1: #007595;
+  --midas-chart-2: #00a6f4;
+  --midas-chart-3: #8e51ff;
+  --midas-chart-4: #00bc7d;
+  --midas-chart-5: #fe9a00;
   --midas-chart-6: #dc2626;
-  --midas-chart-7: #155dfc;
-  --midas-chart-8: #52636f;
+  --midas-chart-7: #008236;
+  --midas-chart-8: #e17100;
   --midas-focus-halo-danger: #dc262629;
   --midas-focus-halo-neutral: #14151717;
 }

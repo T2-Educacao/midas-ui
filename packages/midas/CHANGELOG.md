@@ -1,5 +1,16 @@
 # @t2-educacao/midas
 
+## 0.6.2
+
+### Patch Changes
+
+- Corrige o respiro do Card e do Accordion, a ordem das séries de gráfico e as abas no celular.
+  
+  - Card: o padding usava `--midas-space-3/4/6/8/10`, que valem 3 a 10px (os tokens de espaço são em px). Agora `sm` 16, `default` 20 (o padding de card do Design System T2 2027), `s` 24, `m` 32 e `l` 40.
+  - Accordion: o recuo interno usava `--midas-space-4` (4px). Agora 16px.
+  - Gráficos: as séries `chart-1` a `chart-8` voltam à ordem de matiz anterior à 0.6.0 (1 ciano, 2 céu, 3 violeta, 4 esmeralda, 5 âmbar, 6 rosa, 7 teal, 8 laranja), agora com as cores do Design System T2 2027. Na 0.6.0 a ordem tinha mudado e quem escolhia série pelo matiz ("chart-3 é violeta") recebia outra cor.
+  - TabsList: com mais abas que a largura da tela, a lista rola na horizontal sem barra visível, alinhada ao início no celular, em vez de empurrar a página para o lado.
+
 ## 0.6.1
 
 ### Patch Changes

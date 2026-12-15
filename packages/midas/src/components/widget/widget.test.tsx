@@ -40,7 +40,7 @@ describe("WidgetStat", () => {
     );
     const className = container.firstElementChild?.className ?? "";
     expect(className).toContain("size-[170px]");
-    expect(className).toContain("--midas-chart-2");
+    expect(className).toContain("--midas-chart-3");
     expect(className).toContain("before:bg-(--widget-accent)");
   });
 });

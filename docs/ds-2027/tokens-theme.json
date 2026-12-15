@@ -1059,10 +1059,10 @@
     "token": "chart/1",
     "modes": {
       "Light": {
-        "hex": "#00A6F4"
+        "hex": "#007595"
       },
       "Dark": {
-        "hex": "#00A6F4"
+        "hex": "#A9D5E8"
       }
     },
     "description": "Série 1 de gráficos (Cyan, cor de marca)."
@@ -1071,10 +1071,10 @@
     "token": "chart/2",
     "modes": {
       "Light": {
-        "hex": "#8E51FF"
+        "hex": "#00A6F4"
       },
       "Dark": {
-        "hex": "#8E51FF"
+        "hex": "#00A6F4"
       }
     },
     "description": "Série 2 de gráficos (Sky, apoio)."
@@ -1083,10 +1083,10 @@
     "token": "chart/3",
     "modes": {
       "Light": {
-        "hex": "#00BC7D"
+        "hex": "#8E51FF"
       },
       "Dark": {
-        "hex": "#00BC7D"
+        "hex": "#8E51FF"
       }
     },
     "description": "Série 3 de gráficos."
@@ -1095,10 +1095,10 @@
     "token": "chart/4",
     "modes": {
       "Light": {
-        "hex": "#FE9A00"
+        "hex": "#00BC7D"
       },
       "Dark": {
-        "hex": "#FE9A00"
+        "hex": "#00BC7D"
       }
     },
     "description": "Série 4 de gráficos."
@@ -1107,10 +1107,10 @@
     "token": "chart/5",
     "modes": {
       "Light": {
-        "hex": "#007595"
+        "hex": "#FE9A00"
       },
       "Dark": {
-        "hex": "#36EFC7"
+        "hex": "#FE9A00"
       }
     },
     "description": "Série 5 de gráficos."
@@ -1122,7 +1122,7 @@
         "hex": "#DC2626"
       },
       "Dark": {
-        "hex": "#FEE575"
+        "hex": "#DC2626"
       }
     },
     "description": "Série 6 de gráfico."
@@ -1131,10 +1131,10 @@
     "token": "chart/7",
     "modes": {
       "Light": {
-        "hex": "#155DFC"
+        "hex": "#008236"
       },
       "Dark": {
-        "hex": "#A9D5E8"
+        "hex": "#36EFC7"
       }
     },
     "description": "Série 7 de gráfico."
@@ -1143,10 +1143,10 @@
     "token": "chart/8",
     "modes": {
       "Light": {
-        "hex": "#52636F"
+        "hex": "#E17100"
       },
       "Dark": {
-        "hex": "#C2C8CE"
+        "hex": "#E17100"
       }
     },
     "description": "Série 8 de gráfico."

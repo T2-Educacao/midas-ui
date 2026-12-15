@@ -13,11 +13,11 @@ export const accordionVariants = cva("group/accordion flex w-full flex-col", {
   variants: {
     variant: {
       faq: "[--acc-px:0px]",
-      cards: "gap-2 [--acc-px:var(--midas-space-4)]",
-      filled: "gap-2 [--acc-px:var(--midas-space-4)]",
-      glass: "gap-2 [--acc-px:var(--midas-space-4)]",
+      cards: "gap-2 [--acc-px:var(--midas-space-16)]",
+      filled: "gap-2 [--acc-px:var(--midas-space-16)]",
+      glass: "gap-2 [--acc-px:var(--midas-space-16)]",
       module:
-        "overflow-hidden rounded-container border border-border-subtle bg-surface-default [--acc-px:var(--midas-space-4)]",
+        "overflow-hidden rounded-container border border-border-subtle bg-surface-default [--acc-px:var(--midas-space-16)]",
     },
   },
   defaultVariants: { variant: "faq" },

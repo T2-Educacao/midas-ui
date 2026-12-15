@@ -62,7 +62,7 @@ Todas as partes aceitam `className` (o seu vence), `ref` e repassam as demais pr
 | Prop | Tipo | Padrão | Descrição |
 |---|---|---|---|
 | `collapsed` | `boolean` | `false` | Só ícones (`w-16`); rótulos viram `sr-only` e o NavItem usa `title` |
-| `type` | `"full" \| "basic" \| "minimal"` | `"full"` | `minimal` deixa o item ativo neutro (sno acento) |
+| `type` | `"full" \| "basic" \| "minimal"` | `"full"` | `minimal` deixa o item ativo neutro (sem acento) |
 | `surface` | `"solid" \| "glass" \| "inverse"` | `"solid"` | Solid: `surface-default` + `border-subtle`. Glass: vidro denso sobre mídia. Inverse: força o tema Dark (`data-theme="dark"`) em app claro |
 
 ### NavItem

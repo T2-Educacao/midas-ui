@@ -69,10 +69,10 @@ export const AvatarImage = React.forwardRef<
 AvatarImage.displayName = "AvatarImage";
 
 const fallbackColors = [
-  "bg-chart-1",
-  "bg-chart-3",
-  "bg-chart-4",
   "bg-brand-primary",
+  "bg-chart-2",
+  "bg-chart-4",
+  "bg-chart-5",
   "bg-status-warning-fill",
 ];
 

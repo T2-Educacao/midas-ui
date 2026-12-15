@@ -50,7 +50,7 @@ Tabs.displayName = "Tabs";
 
 export const tabsListVariants = cva(
   [
-    "group/tabs-list inline-flex w-fit items-center justify-center text-content-secondary",
+    "group/tabs-list inline-flex w-fit max-w-full items-center justify-start overflow-x-auto text-content-secondary sm:justify-center [scrollbar-width:none] [&::-webkit-scrollbar]:hidden",
     "group-data-[orientation=vertical]/tabs:h-fit group-data-[orientation=vertical]/tabs:flex-col group-data-[orientation=vertical]/tabs:items-stretch",
   ],
   {
@@ -121,7 +121,7 @@ TabsList.displayName = "TabsList";
 
 export const tabsTriggerVariants = cva(
   [
-    "relative inline-flex flex-1 items-center justify-center whitespace-nowrap border border-transparent text-content-secondary outline-none",
+    "relative inline-flex flex-1 shrink-0 items-center justify-center whitespace-nowrap border border-transparent text-content-secondary outline-none",
     "transition-[color,background-color,border-color,box-shadow] duration-150 motion-reduce:transition-none",
     "hover:text-content-primary focus-visible:focus-ring",
     "disabled:pointer-events-none disabled:text-content-disabled",

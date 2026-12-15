@@ -300,18 +300,18 @@ Acento da marca para destaques, ilustrações e acentos. Ações usam `action-ac
 
 ## Gráficos (chart)
 
-Séries de gráficos do DS 2027: `#00A6F4`, `#8E51FF`, `#00BC7D` e `#FE9A00`. As séries 5 a 8 usam as cores de apoio (verde-menta `#36EFC7` e amarelo `#FEE575`), o acento e um neutro no escuro, e tons com contraste no claro.
+As séries mantêm a ordem de matiz de sempre (1 ciano, 2 céu, 3 violeta, 4 esmeralda, 5 âmbar, 6 rosa, 7 teal, 8 laranja), preenchida só com cores do DS 2027: o acento, as quatro cores de gráfico (`#00A6F4`, `#8E51FF`, `#00BC7D`, `#FE9A00`), o perigo `#DC2626`, a menta de apoio `#36EFC7` e o laranja de atenção `#E17100`. Quem escolhe série pelo matiz não precisa mudar nada.
 
 | Token (variável) | Classes | Escuro | Claro | Quando usar |
 |---|---|---|---|---|
-| `--midas-chart-1` | `bg-chart-1` `text-chart-1` `border-chart-1` | `#00a6f4` | `#00a6f4` | Série 1 de gráficos. |
-| `--midas-chart-2` | `bg-chart-2` `text-chart-2` `border-chart-2` | `#8e51ff` | `#8e51ff` | Série 2 de gráficos. |
-| `--midas-chart-3` | `bg-chart-3` `text-chart-3` `border-chart-3` | `#00bc7d` | `#00bc7d` | Série 3 de gráficos. |
-| `--midas-chart-4` | `bg-chart-4` `text-chart-4` `border-chart-4` | `#fe9a00` | `#fe9a00` | Série 4 de gráficos. |
-| `--midas-chart-5` | `bg-chart-5` `text-chart-5` `border-chart-5` | `#36efc7` | `#007595` | Série 5. No escuro, verde-menta de apoio; no claro, ciano escuro. |
-| `--midas-chart-6` | `bg-chart-6` `text-chart-6` `border-chart-6` | `#fee575` | `#dc2626` | Série 6. No escuro, amarelo de apoio; no claro, vermelho de perigo. |
-| `--midas-chart-7` | `bg-chart-7` `text-chart-7` `border-chart-7` | `#a9d5e8` | `#155dfc` | Série 7. No escuro, o acento; no claro, azul de informação. |
-| `--midas-chart-8` | `bg-chart-8` `text-chart-8` `border-chart-8` | `#c2c8ce` | `#52636f` | Série 8, neutra. |
+| `--midas-chart-1` | `bg-chart-1` `text-chart-1` `border-chart-1` | `#a9d5e8` | `#007595` | Série 1, ciano: o acento no escuro, o ciano escuro no claro. |
+| `--midas-chart-2` | `bg-chart-2` `text-chart-2` `border-chart-2` | `#00a6f4` | `#00a6f4` | Série 2, céu (#00A6F4). |
+| `--midas-chart-3` | `bg-chart-3` `text-chart-3` `border-chart-3` | `#8e51ff` | `#8e51ff` | Série 3, violeta (#8E51FF). |
+| `--midas-chart-4` | `bg-chart-4` `text-chart-4` `border-chart-4` | `#00bc7d` | `#00bc7d` | Série 4, esmeralda (#00BC7D). |
+| `--midas-chart-5` | `bg-chart-5` `text-chart-5` `border-chart-5` | `#fe9a00` | `#fe9a00` | Série 5, âmbar (#FE9A00). |
+| `--midas-chart-6` | `bg-chart-6` `text-chart-6` `border-chart-6` | `#dc2626` | `#dc2626` | Série 6, rosa: o vermelho de perigo do DS (#DC2626). |
+| `--midas-chart-7` | `bg-chart-7` `text-chart-7` `border-chart-7` | `#36efc7` | `#008236` | Série 7, teal: verde-menta de apoio no escuro, verde de sucesso no claro. |
+| `--midas-chart-8` | `bg-chart-8` `text-chart-8` `border-chart-8` | `#e17100` | `#e17100` | Série 8, laranja: o laranja de atenção do DS (#E17100). |
 
 **Não faça:** Não use as cores de série para significado de status (verde = sucesso, vermelho = erro).
 

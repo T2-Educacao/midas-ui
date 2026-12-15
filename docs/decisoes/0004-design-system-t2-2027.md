@@ -34,7 +34,7 @@ Os valores de cor por tema estão em `docs/ds-2027/tokens-theme.json` (Escuro e 
 ### Avisos, gráficos e apoio
 
 - Avisos: sucesso `#008236`, atenção `#E17100` (texto `#0A0A0A`), perigo `#DC2626`, informação `#155DFC`. Os tons suaves (`subtle`, `border`, `content`) usam os primitivos do Tailwind v4.
-- Gráficos: `chart-1` a `chart-4` são `#00A6F4`, `#8E51FF`, `#00BC7D`, `#FE9A00`. `chart-5` a `chart-8` usam as cores de apoio (verde-menta `#36EFC7`, amarelo `#FEE575`), o acento e um neutro no escuro; no claro, tons com contraste (`#007595`, `#DC2626`, `#155DFC`, `#52636F`).
+- Gráficos (desde a 0.6.2): as séries mantêm a ordem de matiz anterior (1 ciano, 2 céu, 3 violeta, 4 esmeralda, 5 âmbar, 6 rosa, 7 teal, 8 laranja), preenchida só com cores do DS: acento `#A9D5E8` (`#007595` no claro), `#00A6F4`, `#8E51FF`, `#00BC7D`, `#FE9A00`, perigo `#DC2626`, menta `#36EFC7` (`#008236` no claro) e atenção `#E17100`. Na 0.6.0 a ordem tinha mudado, o que trocava a cor de quem escolhe série pelo matiz.
 - O azul da plataforma `#009ECE` e os antigos `#0084CA`, `#00B8DB` e `#00D3F2` não são cor do Midas.
 
 ### Tipografia, escalas e ícones
