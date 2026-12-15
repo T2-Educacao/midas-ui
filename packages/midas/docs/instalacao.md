@@ -81,7 +81,18 @@ export default function RootLayout({ children }: { children: React.ReactNode }) 
 }
 ```
 
-Sem `next/font` (ex.: hub em Pages Router), o Midas tenta as fontes `"Geist"` e `"JetBrains Mono"` instaladas ou carregadas pelo projeto.
+Sem `next/font` (ex.: hub em Pages Router, apps Vite), essas variáveis não existem e o Midas usa direto as famílias `"Geist"` e `"JetBrains Mono"`. Basta o projeto carregá-las, por exemplo no `<head>` do `index.html`:
+
+```html
+<link rel="preconnect" href="https://fonts.googleapis.com" />
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+<link
+  rel="stylesheet"
+  href="https://fonts.googleapis.com/css2?family=Geist:wght@400;500;600&family=JetBrains+Mono:wght@400;500&display=swap"
+/>
+```
+
+Use só os pesos 400, 500 e 600: o Design System T2 2027 não usa bold.
 
 ## 4. Tema claro (opcional)
 

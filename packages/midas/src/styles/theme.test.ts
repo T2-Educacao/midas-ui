@@ -103,6 +103,12 @@ describe("theme.css", () => {
     expect(css).toContain(':root:not(.light, [data-theme="light"])');
   });
 
+  it("mantém Geist e JetBrains Mono quando o projeto não define as variáveis do next/font", () => {
+    expect(css).toContain(`--midas-font-sans: var(--font-geist-sans, "Geist"),`);
+    expect(css).toContain(`var(--font-jetbrains-mono, "JetBrains Mono"),`);
+    expect(css).not.toMatch(/var\(--font-(geist-sans|jetbrains-mono)\),/);
+  });
+
   it("define as escalas de raio do DS", () => {
     expect(css).toContain("--midas-radius-sm: 6px;");
     expect(css).toContain("--midas-radius-lg: 10px;");

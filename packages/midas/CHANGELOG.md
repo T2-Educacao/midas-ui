@@ -1,5 +1,11 @@
 # @t2-educacao/midas
 
+## 0.6.1
+
+### Patch Changes
+
+- Corrige a fonte fora do Next: `--midas-font-sans` e `--midas-font-mono` agora usam `var(--font-geist-sans, "Geist")` e `var(--font-jetbrains-mono, "JetBrains Mono")`. Antes, sem `next/font`, a variável não definida invalidava a lista inteira e a página caía na fonte padrão do navegador. Projetos Vite (como o forms) não precisam mais definir essas variáveis.
+
 ## 0.6.0
 
 ### Minor Changes

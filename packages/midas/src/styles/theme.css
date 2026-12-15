@@ -257,9 +257,9 @@
 }
 
 :root {
-  --midas-font-sans: var(--font-geist-sans), "Geist", Inter, -apple-system, system-ui, sans-serif;
+  --midas-font-sans: var(--font-geist-sans, "Geist"), Inter, -apple-system, system-ui, sans-serif;
   --midas-font-mono:
-    var(--font-jetbrains-mono), "JetBrains Mono", ui-monospace, "SF Mono", Menlo, monospace;
+    var(--font-jetbrains-mono, "JetBrains Mono"), ui-monospace, "SF Mono", Menlo, monospace;
 
   --midas-font-size-xs: 12px;
   --midas-font-size-sm: 14px;
