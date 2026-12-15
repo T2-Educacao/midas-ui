@@ -205,7 +205,7 @@ Itens selecionados no acento: opções, chips, linhas, menu ativo, dia do calend
 
 | Token (variável) | Classes | Escuro | Claro | Quando usar |
 |---|---|---|---|---|
-| `--midas-selection-bg` | `bg-selection-bg` `text-selection-bg` `border-selection-bg` | `#28333b` | `#a9d5e833` | Fundo de itens selecionados (opções, chips, linhas, menu ativo). |
+| `--midas-selection-bg` | `bg-selection-bg` `text-selection-bg` `border-selection-bg` | `#28333b` | `#a9d5e826` | Fundo de itens selecionados (opções, chips, linhas, menu ativo). |
 | `--midas-selection-border` | `bg-selection-border` `text-selection-border` `border-selection-border` | `#a9d5e8` | `#007595` | Borda de itens selecionados. Contraste ≥ 3:1. |
 | `--midas-selection-content` | `bg-selection-content` `text-selection-content` `border-selection-content` | `#a9d5e8` | `#007595` | Texto/ícone de itens selecionados sobre selection/bg. |
 | `--midas-selection-fill` | `bg-selection-fill` `text-selection-fill` `border-selection-fill` | `#a9d5e8` | `#007595` | Preenchimento sólido de seleção: checkbox, radio, switch, dia do calendário, stepper. |

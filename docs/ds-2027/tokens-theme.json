@@ -543,7 +543,7 @@
     "token": "selection/bg",
     "modes": {
       "Light": {
-        "hex": "#A9D5E833"
+        "hex": "#A9D5E826"
       },
       "Dark": {
         "hex": "#28333B"

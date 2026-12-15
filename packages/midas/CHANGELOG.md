@@ -1,5 +1,11 @@
 # @t2-educacao/midas
 
+## 0.6.3
+
+### Patch Changes
+
+- Seleção no tema claro com contraste: `selection-bg` passa de `#A9D5E8` a 20% para 15%. Com 20%, o texto `selection-content` (`#007595`) sobre o fundo `#F2F4F6` ficava em 4,47:1, um pouco abaixo dos 4,5:1. Agora dá 4,56:1 no fundo da página e 4,99:1 no branco.
+
 ## 0.6.2
 
 ### Patch Changes
