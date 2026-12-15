@@ -23,7 +23,7 @@ Aceita as props do [Switch do Radix](https://www.radix-ui.com/primitives/docs/co
 | Prop | Tipo | Padrão | Descrição |
 |---|---|---|---|
 | `size` | `"sm" \| "default" \| "md" \| "lg"` | `"default"` | Tamanho do alternador (`default` = `md`) |
-| `tone` | `"brand" \| "neutral"` | `"brand"` | Ligado em Cyan (`selection-fill`) ou preto no claro e branco nos escuros |
+| `tone` | `"brand" \| "neutral"` | `"brand"` | Ligado no acento (`selection-fill`) ou grafite no claro e claro no escuro |
 | `checked` / `defaultChecked` | `boolean` | `false` | Estado controlado / inicial |
 | `onCheckedChange` | `(checked: boolean) => void` | | Chamado ao mudar |
 | `disabled` | `boolean` | `false` | Desabilita |

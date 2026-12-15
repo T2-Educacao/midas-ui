@@ -40,7 +40,7 @@ describe("WidgetStat", () => {
     );
     const className = container.firstElementChild?.className ?? "";
     expect(className).toContain("size-[170px]");
-    expect(className).toContain("--midas-chart-3");
+    expect(className).toContain("--midas-chart-2");
     expect(className).toContain("before:bg-(--widget-accent)");
   });
 });
@@ -140,9 +140,15 @@ describe("WidgetAsset", () => {
 describe("WidgetImage", () => {
   it("renderiza imagem decorativa e título", async () => {
     const { container } = render(
-      <WidgetImage src="/capa.jpg" type="course" eyebrow="CURSO" title="CPA-20" meta="178 aulas" />,
+      <WidgetImage
+        src="/capa.jpg"
+        type="course"
+        eyebrow="CURSO"
+        title="C-Pro R"
+        meta="178 aulas"
+      />,
     );
-    expect(screen.getByText("CPA-20")).toBeInTheDocument();
+    expect(screen.getByText("C-Pro R")).toBeInTheDocument();
     expect(container.querySelector("img")).toHaveAttribute("alt", "");
     await expectNoA11yViolations(container);
   });

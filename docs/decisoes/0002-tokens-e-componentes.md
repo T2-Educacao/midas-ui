@@ -1,7 +1,7 @@
 # 0002: Tokens, cores, ícones e componentes
 
 - **Data:** 2026-10-02
-- **Status:** aceita
+- **Status:** aceita (a fonte de cores e o tema Dark Blue foram substituídos pela [0004](0004-design-system-t2-2027.md))
 - **Contexto:** o Figma do Midas (`KzWOVP0JoUFbqLp3LkFIFk`) foi explorado pela API REST. Os componentes seguem o kit do shadcn/ui (mesmas variantes, tamanhos e estados); a página Colors só tem escalas neutras do Tailwind e as cores de marca ainda não foram definidas pela design.
 
 ## Decisões

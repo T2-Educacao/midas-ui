@@ -34,7 +34,7 @@ export default function BreadcrumbTipos() {
           </BreadcrumbItem>
           <BreadcrumbSeparator />
           <BreadcrumbItem>
-            <BreadcrumbLink href="#cpa">Preparatório CPA-20</BreadcrumbLink>
+            <BreadcrumbLink href="#cpa">Preparatório C-Pro R</BreadcrumbLink>
           </BreadcrumbItem>
           <BreadcrumbSeparator />
           <BreadcrumbItem>

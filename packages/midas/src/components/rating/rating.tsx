@@ -126,7 +126,7 @@ function itemLabel(type: RatingType, n: number, count: number, text?: string) {
   if (type === "number" || type === "nps") return text ? `${n}: ${text}` : `${n}`;
   const unit = type === "star" ? "estrelas" : type === "coin" ? "moedas" : "cofrinhos";
   const base = type === "emoji" ? `${n} de ${count}` : `${n} de ${count} ${unit}`;
-  return text ? `${base} — ${text}` : base;
+  return text ? `${base}: ${text}` : base;
 }
 
 export const Rating = React.forwardRef<HTMLDivElement, RatingProps>(

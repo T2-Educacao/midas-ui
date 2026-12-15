@@ -24,7 +24,7 @@ export default function HeroContinuar() {
           <HeroChip>Prova em 23 dias</HeroChip>
         </HeroChips>
         <HeroEyebrow>CONTINUE ESTUDANDO</HeroEyebrow>
-        <HeroTitle>Preparatório CPA-20</HeroTitle>
+        <HeroTitle>Preparatório C-Pro R</HeroTitle>
         <HeroDescription>Revise fundos de investimento e conclua o módulo 3.</HeroDescription>
         <HeroProgress label="71 de 178 aulas concluídas" value={40} />
         <HeroActions>

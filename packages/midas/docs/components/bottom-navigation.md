@@ -1,6 +1,6 @@
 ---
 title: "Bottom Navigation"
-description: "Navegação principal no mobile com 3 a 5 destinos. Estilos bar, minimal, glass-bar, floating, icon-pill e center-action; item ativo em Cyan (ou neutro no minimal); luz opcional."
+description: "Navegação principal no mobile com 3 a 5 destinos. Estilos bar, minimal, glass-bar, floating, icon-pill e center-action; item ativo no acento (ou neutro no minimal); luz opcional."
 ---
 
 ```tsx
@@ -52,7 +52,7 @@ Todas as partes aceitam `className` (o seu vence) e `ref`.
 | Prop | Tipo | Padrão | Descrição |
 |---|---|---|---|
 | `variant` | `"bar" \| "minimal" \| "glass-bar" \| "floating" \| "icon-pill" \| "center-action"` | `"bar"` | Estilo do Figma |
-| `showLight` | `boolean` | `false` | Spot Cyan suave sob o item ativo |
+| `showLight` | `boolean` | `false` | Spot no acento suave sob o item ativo |
 | `aria-label` | `string` | `"Principal"` | Nome do nav |
 
 ### BottomNavigationItem

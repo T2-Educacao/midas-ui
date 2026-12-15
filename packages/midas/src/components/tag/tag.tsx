@@ -23,7 +23,7 @@ const subtleTone: Record<TagTone, string> = {
   danger: "border-status-danger-border bg-status-danger-subtle text-status-danger-content",
   warning: "border-status-warning-border bg-status-warning-subtle text-status-warning-content",
   info: "border-status-info-border bg-status-info-subtle text-status-info-content",
-  inverse: "border-transparent bg-action-primary-bg text-action-primary-content",
+  inverse: "border-transparent bg-action-neutral-bg text-action-neutral-content",
   media:
     "border-transparent bg-material-scrim-bg text-material-on-media-content backdrop-blur-midas-sm",
 };
@@ -35,7 +35,7 @@ const accentOf: Record<TagTone, string> = {
   danger: "text-status-danger-content",
   warning: "text-status-warning-content",
   info: "text-status-info-content",
-  inverse: "text-action-primary-content",
+  inverse: "text-action-neutral-content",
   media: "text-material-on-media-content",
 };
 
@@ -46,7 +46,7 @@ const dotOf: Record<TagTone, string> = {
   danger: "bg-status-danger-fill",
   warning: "bg-status-warning-fill",
   info: "bg-status-info-fill",
-  inverse: "bg-action-primary-content",
+  inverse: "bg-action-neutral-content",
   media: "bg-material-on-media-content",
 };
 

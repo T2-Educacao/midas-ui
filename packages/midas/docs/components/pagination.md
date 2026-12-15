@@ -79,7 +79,7 @@ Todas as partes aceitam `className` (o seu vence) e `ref` (exceto `PaginationEll
 | Prop | Tipo | Padrão | Descrição |
 |---|---|---|---|
 | `size` | `"md" \| "sm"` | `"md"` | MD: 32px (`h-control-md`, `text-mono-md`). SM: 28px |
-| `tone` | `"brand" \| "neutral"` | `"brand"` | Página atual em `selection-*` (Cyan) ou preto/branco |
+| `tone` | `"brand" \| "neutral"` | `"brand"` | Página atual em `selection-*` (acento) ou neutro invertido |
 
 ### PaginationLink
 
@@ -105,7 +105,7 @@ Também exportados: `getPageRange(atual, total, siblings)`, `paginationVariants`
 
 ## Estados do item
 
-Default (`content-secondary`), Hover (`state-hover`), Active (`selection-bg` + borda 1px `selection-border` no Brand; `action-primary-bg` no Neutral), Focus (borda 1px + halo 4px do `focus-ring`), Disabled (`aria-disabled`, `content-disabled`).
+Default (`content-secondary`), Hover (`state-hover`), Active (`selection-bg` + borda 1px `selection-border` no Brand; `action-neutral-bg` no Neutral), Focus (borda 1px + halo 4px do `focus-ring`), Disabled (`aria-disabled`, `content-disabled`).
 
 ## Exemplos
 

@@ -46,7 +46,7 @@ describe("Toast", () => {
       toast("Escuro");
     });
     await screen.findByText("Escuro");
-    expect(document.querySelector("[data-sonner-toast]")).toHaveClass("bg-action-primary-bg");
+    expect(document.querySelector("[data-sonner-toast]")).toHaveClass("bg-action-neutral-bg");
   });
 
   it("usa raio de container e largura de 400px", async () => {

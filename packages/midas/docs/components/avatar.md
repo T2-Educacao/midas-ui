@@ -72,7 +72,7 @@ Outros:
 | `xl` 64 / `2xl` 96 | Perfil |
 | Badge `online`/`away`/`busy` | Presença (verde, âmbar, vermelho com barra) |
 | Badge `offline` | Contorno vazado |
-| Badge `verified` | Conta verificada (ciano com check) |
+| Badge `verified` | Conta verificada (acento com check) |
 | Badge `count` | Notificações |
 
 ## Acessibilidade

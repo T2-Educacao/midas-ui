@@ -68,7 +68,7 @@ describe("Slider (Figma)", () => {
   it("tom neutro usa o preenchimento primário", () => {
     const { container } = render(<Slider defaultValue={[50]} tone="neutral" aria-label="Meta" />);
     expect(container.querySelector("[data-slot='slider-range']")).toHaveClass(
-      "bg-action-primary-bg",
+      "bg-action-neutral-bg",
     );
   });
 });

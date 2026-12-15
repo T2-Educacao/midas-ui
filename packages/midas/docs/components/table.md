@@ -64,7 +64,7 @@ Todas as partes aceitam `className` (o seu vence), `ref` e repassam as demais pr
 | `surface` | `"solid" \| "glass" \| "plain"` | `"solid"` | Solid: card com borda sutil e `elevation-card`. Glass: vidro, só sobre imagem/aurora. Plain: sem card, só divisores |
 | `density` | `"default" \| "compact"` | `"default"` | Compact: linhas de 40px |
 | `size` | `"default" \| "sm"` | `"default"` | Nome antigo de `density` (`sm` = `compact`); tem prioridade se informado |
-| `tone` | `"brand" \| "neutral"` | `"brand"` | Linha selecionada em `selection-bg` (Cyan) ou `surface-muted` |
+| `tone` | `"brand" \| "neutral"` | `"brand"` | Linha selecionada em `selection-bg` (acento) ou `surface-muted` |
 | `striped` | `boolean` | `false` | Linhas zebradas |
 | `containerClassName` | `string` | | Classes do contêiner |
 

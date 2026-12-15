@@ -9,7 +9,7 @@ describe("Rating", () => {
     render(<Rating aria-label="Avaliar aula" />);
     expect(screen.getByRole("radiogroup", { name: "Avaliar aula" })).toBeInTheDocument();
     expect(screen.getAllByRole("radio")).toHaveLength(5);
-    expect(screen.getByRole("radio", { name: "4 de 5 estrelas — Muito bom" })).toBeInTheDocument();
+    expect(screen.getByRole("radio", { name: "4 de 5 estrelas: Muito bom" })).toBeInTheDocument();
   });
 
   it("seleciona ao clicar e mostra o rótulo do valor", async () => {

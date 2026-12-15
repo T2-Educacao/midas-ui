@@ -17,7 +17,7 @@ import { Quote } from "@t2-educacao/midas";
 |---|---|
 | `blockquote` | Fala de professor ou autor dentro do conteúdo |
 | `pull-quote` | Frase de destaque centralizada, com ícone de aspas |
-| `testimonial` | Depoimento de aluno; aceita `badge` (ex.: "Aprovada · CPA-20") |
+| `testimonial` | Depoimento de aluno; aceita `badge` (ex.: "Aprovada · C-Pro R") |
 | `tip` | Dica curta (até 3 linhas) ligada ao aula; `label` mostra "DICA DA PROFESSORA" |
 | `citation` | Texto normativo; fonte em mono (`source`) e link para o documento (`href`) |
 
@@ -44,7 +44,7 @@ Renderiza `<figure>` com `<blockquote>` e `<figcaption>`. Exporta `quoteVariants
   Estudar 25 minutos por dia vence uma maratona de fim de semana.
 </Quote>
 
-<Quote type="testimonial" surface="card" author="Mariana Ribeiro" badge={<Badge>Aprovada · CPA-20</Badge>}>
+<Quote type="testimonial" surface="card" author="Mariana Ribeiro" badge={<Badge>Aprovada · C-Pro R</Badge>}>
   Os simulados eram iguais à prova.
 </Quote>
 

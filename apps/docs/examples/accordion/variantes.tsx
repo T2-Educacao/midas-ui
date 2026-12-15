@@ -28,7 +28,7 @@ export default function AccordionVariantes() {
             </AccordionContent>
           </AccordionItem>
           <AccordionItem value="b">
-            <AccordionTrigger>Quanto tempo vale a certificação CPA-20?</AccordionTrigger>
+            <AccordionTrigger>Quanto tempo vale a certificação C-Pro R?</AccordionTrigger>
             <AccordionContent>Cinco anos, com possibilidade de renovação.</AccordionContent>
           </AccordionItem>
           <AccordionItem value="c" disabled>

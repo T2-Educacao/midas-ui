@@ -11,7 +11,7 @@ const perguntas: QuestionnaireQuestion[] = [
     description: "Escolha uma.",
     options: [
       { value: "cpa", label: "CPA" },
-      { value: "cpro-r", label: "CPRO-R" },
+      { value: "cpro-r", label: "C-Pro R" },
     ],
   },
   {
@@ -60,7 +60,7 @@ describe("Questionnaire", () => {
     render(<Questionnaire questions={perguntas} shortcuts="letters" />);
     await userEvent.click(screen.getByRole("radio", { name: "CPA" }));
     await userEvent.keyboard("b");
-    expect(screen.getByRole("radio", { name: "CPRO-R" })).toBeChecked();
+    expect(screen.getByRole("radio", { name: "C-Pro R" })).toBeChecked();
   });
 
   it("mostra a mensagem da validação personalizada", async () => {

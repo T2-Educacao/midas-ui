@@ -35,7 +35,7 @@ Aceita todas as props de `<select>` mais:
 <NativeSelect aria-label="Certificação">
   <optgroup label="Bancárias">
     <option value="cpa">CPA</option>
-    <option value="cpro-r">CPRO-R</option>
+    <option value="cpro-r">C-Pro R</option>
   </optgroup>
 </NativeSelect>
 ```

@@ -86,7 +86,7 @@ Renderiza `<section>` com `data-slot="hero"`. Exporta `heroVariants`.
       <HeroChip>7 dias seguidos</HeroChip>
     </HeroChips>
     <HeroEyebrow>CONTINUE ESTUDANDO</HeroEyebrow>
-    <HeroTitle>Preparatório CPA-20</HeroTitle>
+    <HeroTitle>Preparatório C-Pro R</HeroTitle>
     <HeroDescription>Revise fundos de investimento e conclua o módulo 3.</HeroDescription>
     <HeroProgress label="71 de 178 aulas concluídas" value={40} />
     <HeroActions>
@@ -107,12 +107,12 @@ Renderiza `<section>` com `data-slot="hero"`. Exporta `heroVariants`.
 
 ```tsx
 <HeroTrailer
-  title="Trailer CPA-20"
+  title="Trailer C-Pro R"
   src="/trailer.mp4"
   cover={(abrir) => (
     <Hero media={<img src="/capa.jpg" alt="" />}>
       <HeroContent>
-        <HeroTitle>Preparatório CPA-20</HeroTitle>
+        <HeroTitle>Preparatório C-Pro R</HeroTitle>
         <HeroActions>
           <Button onClick={abrir}>Ver trailer</Button>
         </HeroActions>

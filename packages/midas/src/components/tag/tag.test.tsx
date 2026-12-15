@@ -53,7 +53,7 @@ describe("Tag", () => {
         <Tag tone="media">mídia</Tag>
       </>,
     );
-    expect(screen.getByText("escuro")).toHaveClass("bg-action-primary-bg");
+    expect(screen.getByText("escuro")).toHaveClass("bg-action-neutral-bg");
     expect(screen.getByText("mídia")).toHaveClass("bg-material-scrim-bg");
   });
 
@@ -83,20 +83,20 @@ describe("Tag", () => {
     const onRemove = vi.fn();
     render(
       <Tag onRemove={onRemove} tone="brand">
-        CPA-20
+        C-Pro R
       </Tag>,
     );
-    await userEvent.click(screen.getByRole("button", { name: "Remover CPA-20" }));
+    await userEvent.click(screen.getByRole("button", { name: "Remover C-Pro R" }));
     expect(onRemove).toHaveBeenCalledTimes(1);
   });
 
   it("desabilitado bloqueia a remoção", () => {
     render(
       <Tag onRemove={() => {}} disabled>
-        CEA
+        C-Pro I
       </Tag>,
     );
-    expect(screen.getByRole("button", { name: "Remover CEA" })).toBeDisabled();
+    expect(screen.getByRole("button", { name: "Remover C-Pro I" })).toBeDisabled();
   });
 
   it("com asChild vira link", () => {

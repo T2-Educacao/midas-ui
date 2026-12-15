@@ -60,7 +60,7 @@ describe("Switch", () => {
     expect(screen.getByRole("switch")).toHaveClass(
       "h-6",
       "w-11",
-      "data-[state=checked]:bg-action-primary-bg",
+      "data-[state=checked]:bg-action-neutral-bg",
     );
   });
 

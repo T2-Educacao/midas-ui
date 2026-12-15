@@ -30,7 +30,7 @@ describe("Hero", () => {
       <Hero ref={ref} className="extra" aria-label="Destaque">
         <HeroContent>
           <HeroEyebrow>CONTINUE ESTUDANDO</HeroEyebrow>
-          <HeroTitle>Preparatório CPA-20</HeroTitle>
+          <HeroTitle>Preparatório C-Pro R</HeroTitle>
           <HeroDescription>Revise fundos de investimento.</HeroDescription>
           <HeroChips>
             <HeroChip>7 dias seguidos</HeroChip>
@@ -49,7 +49,7 @@ describe("Hero", () => {
     expect(hero?.className).toContain("extra");
     expect(hero?.className).toContain("bg-surface-default");
     expect(ref.current).toBe(hero);
-    expect(screen.getByRole("heading", { name: "Preparatório CPA-20" })).toBeInTheDocument();
+    expect(screen.getByRole("heading", { name: "Preparatório C-Pro R" })).toBeInTheDocument();
     expect(screen.getByRole("progressbar")).toHaveAttribute("aria-valuenow", "40");
     await expectNoA11yViolations(container);
   });
@@ -144,7 +144,7 @@ describe("HeroTrailer", () => {
   it("mostra a capa e troca pelo vídeo no mesmo lugar", () => {
     render(
       <HeroTrailer
-        title="Trailer CPA-20"
+        title="Trailer C-Pro R"
         durationHint={102}
         cover={(openTrailer) => (
           <button type="button" onClick={openTrailer}>
@@ -154,7 +154,7 @@ describe("HeroTrailer", () => {
       />,
     );
     fireEvent.click(screen.getByRole("button", { name: "Ver trailer" }));
-    expect(screen.getByRole("group", { name: "Trailer CPA-20" })).toBeInTheDocument();
+    expect(screen.getByRole("group", { name: "Trailer C-Pro R" })).toBeInTheDocument();
     fireEvent.click(screen.getByRole("button", { name: "Voltar" }));
     expect(screen.getByRole("button", { name: "Ver trailer" })).toBeInTheDocument();
   });

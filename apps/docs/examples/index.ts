@@ -651,7 +651,7 @@ export const examples: Record<string, Example[]> = {
     {
       id: "validacao-e-condicional",
       title: "Validação, condicional e barra de progresso",
-      description: "Escolha CPRO-R para ver a pergunta extra.",
+      description: "Escolha C-Pro R para ver a pergunta extra.",
       Component: QuestionnaireValidacaoECondicional,
     },
     {

@@ -33,7 +33,7 @@ export default function WidgetMensagensEAlertas() {
       <WidgetImage
         src="https://images.unsplash.com/photo-1554224155-6726b3ff858f?w=600"
         eyebrow="CURSO"
-        title="Preparatório CPA-20"
+        title="Preparatório C-Pro R"
         meta="178 aulas"
       />
     </div>

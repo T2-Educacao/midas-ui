@@ -123,7 +123,7 @@ export const StepperItem = React.forwardRef<HTMLLIElement, StepperItemProps>(
               "after:absolute after:bg-border-default last:after:hidden",
               "data-[orientation=horizontal]:after:start-9 data-[orientation=horizontal]:after:end-2 data-[orientation=horizontal]:after:top-3.5 data-[orientation=horizontal]:after:h-px",
               "data-[orientation=vertical]:after:start-3.5 data-[orientation=vertical]:after:top-9 data-[orientation=vertical]:after:-bottom-2 data-[orientation=vertical]:after:w-px",
-              "data-[state=completed]:after:bg-action-accent-bg",
+              "data-[state=completed]:after:bg-selection-fill",
             ],
             className,
           )}
@@ -164,7 +164,7 @@ function StepperBar() {
       <span
         className={cn(
           "absolute inset-y-0 start-0 rounded-pill transition-[width] duration-300 motion-reduce:transition-none",
-          state === "completed" && "w-full bg-action-accent-bg",
+          state === "completed" && "w-full bg-selection-fill",
           state === "current" && "w-1/2 bg-selection-fill",
           state === "error" && "w-full bg-status-danger-fill",
           state === "pending" && "w-0",
@@ -183,9 +183,9 @@ function StepperIndicator() {
     content = <span className="size-2 rounded-pill bg-current" />;
   } else if (indicator === "icon") {
     content =
-      state === "completed" && !icon ? <IconCheck className="size-icon-sm" stroke={3} /> : icon;
+      state === "completed" && !icon ? <IconCheck className="size-icon-sm" stroke={2} /> : icon;
   } else {
-    content = state === "completed" ? <IconCheck className="size-icon-sm" stroke={3} /> : step + 1;
+    content = state === "completed" ? <IconCheck className="size-icon-sm" stroke={2} /> : step + 1;
   }
   return (
     <span
@@ -284,7 +284,7 @@ export const StepperCompact = React.forwardRef<HTMLDivElement, StepperCompactPro
             key={position}
             className={cn(
               "h-1 flex-1 rounded-pill",
-              position < value && "bg-action-accent-bg",
+              position < value && "bg-selection-fill",
               position === value && "bg-selection-fill",
               position > value && "bg-border-default",
             )}

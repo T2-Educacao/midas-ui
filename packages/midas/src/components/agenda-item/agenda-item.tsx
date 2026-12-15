@@ -76,7 +76,7 @@ export const AgendaItem = React.forwardRef<HTMLElement, AgendaItemProps>(
             today
               ? resolvedTone === "brand"
                 ? "border-action-accent-bg bg-action-accent-bg text-action-accent-content"
-                : "border-action-primary-bg bg-action-primary-bg text-action-primary-content"
+                : "border-action-neutral-bg bg-action-neutral-bg text-action-neutral-content"
               : "border-border-subtle bg-surface-muted text-content-primary",
           )}
         >

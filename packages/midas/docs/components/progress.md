@@ -59,7 +59,7 @@ A linha tem 3px, ocupa toda a largura e fica na borda inferior do header (`absol
 
 | Estilo | Quando usar |
 |---|---|
-| `accent` | Padrão (ciano sólido) |
+| `accent` | Padrão (acento sólido) |
 | `neutral` | Interfaces sóbrias e dados |
 | `gradient` | Degradê curto na cor da marca |
 | `glow` | Conquista e progresso "vivo". Um por tela |

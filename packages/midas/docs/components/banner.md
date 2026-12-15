@@ -21,7 +21,7 @@ Diferente do [Toast](./toast.md), o Banner fica até a situação ser resolvida 
 </Banner>
 
 <Banner status="info" layout="inline" onClose={() => setAberto(false)}
-  action={<BannerAction asChild><a href="/trilhas/cea">Ver trilha</a></BannerAction>}>
+  action={<BannerAction asChild><a href="/trilhas/cpro-i">Ver trilha</a></BannerAction>}>
   Comece pelo módulo 1 quando quiser.
 </Banner>
 ```

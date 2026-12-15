@@ -62,7 +62,7 @@ Todas as partes aceitam `className` (o seu vence), `ref` e repassam as demais pr
 | Prop | Tipo | Padrão | Descrição |
 |---|---|---|---|
 | `collapsed` | `boolean` | `false` | Só ícones (`w-16`); rótulos viram `sr-only` e o NavItem usa `title` |
-| `type` | `"full" \| "basic" \| "minimal"` | `"full"` | `minimal` deixa o item ativo neutro (sem Cyan) |
+| `type` | `"full" \| "basic" \| "minimal"` | `"full"` | `minimal` deixa o item ativo neutro (sno acento) |
 | `surface` | `"solid" \| "glass" \| "inverse"` | `"solid"` | Solid: `surface-default` + `border-subtle`. Glass: vidro denso sobre mídia. Inverse: força o tema Dark (`data-theme="dark"`) em app claro |
 
 ### NavItem
@@ -71,7 +71,7 @@ Todas as partes aceitam `className` (o seu vence), `ref` e repassam as demais pr
 |---|---|---|---|
 | `type` | `"sidebar" \| "sub" \| "rail" \| "header" \| "bottom" \| "bottom-icon"` | `"sidebar"` | Tipo do Figma. `rail` e `bottom-icon` mostram só o ícone |
 | `active` | `boolean` | `false` | Item atual (`aria-current="page"`) |
-| `emphasis` | `"selected" \| "neutral"` | `"selected"` | Selected: luz Cyan sutil (gradiente + traço). Neutral (Active do Figma): `state-pressed` |
+| `emphasis` | `"selected" \| "neutral"` | `"selected"` | Selected: luz no acento sutil (gradiente + traço). Neutral (Active do Figma): `state-pressed` |
 | `icon` | `ReactNode` | | Ícone Tabler |
 | `badge` | `ReactNode` | | Contador em mono, à direita (oculto quando recolhida) |
 | `showChevron` | `boolean` | `false` | Chevron de dropdown; gira com `aria-expanded` |
@@ -82,7 +82,7 @@ Também exportado: `navItemVariants`.
 
 ## Estados do NavItem
 
-Default `content-secondary`; Hover `state-hover` + borda sutil e texto `content-primary`; Selected gradiente Cyan (`selection-bg`) + borda `selection-border`; Active neutro `state-pressed`; Focus `focus-ring`; Disabled `content-disabled`. No tipo `header`, o item atual ganha um traço Cyan de 2px sob o texto.
+Default `content-secondary`; Hover `state-hover` + borda sutil e texto `content-primary`; Selected gradiente no acento (`selection-bg`) + borda `selection-border`; Active neutro `state-pressed`; Focus `focus-ring`; Disabled `content-disabled`. No tipo `header`, o item atual ganha um traço no acento de 2px sob o texto.
 
 ## Exemplos
 

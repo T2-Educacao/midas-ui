@@ -33,7 +33,7 @@ describe("RadioGroup", () => {
     expect(screen.getByRole("radio", { name: "A" })).toHaveClass("size-4", "bg-field-bg");
     expect(screen.getByRole("radio", { name: "B" })).toHaveClass(
       "size-5",
-      "data-[state=checked]:bg-action-primary-bg",
+      "data-[state=checked]:bg-action-neutral-bg",
     );
   });
 

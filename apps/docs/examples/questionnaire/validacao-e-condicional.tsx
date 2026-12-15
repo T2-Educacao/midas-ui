@@ -8,13 +8,13 @@ const perguntas: QuestionnaireQuestion[] = [
     title: "Qual certificação?",
     options: [
       { value: "cpa", label: "CPA" },
-      { value: "cpro-r", label: "CPRO-R" },
+      { value: "cpro-r", label: "C-Pro R" },
     ],
   },
   {
     id: "modulo",
-    title: "Qual módulo da CPRO-R você quer começar?",
-    description: "Só aparece para quem escolheu CPRO-R.",
+    title: "Qual módulo da C-Pro R você quer começar?",
+    description: "Só aparece para quem escolheu C-Pro R.",
     when: (respostas) => respostas.certificacao?.values[0] === "cpro-r",
     options: [
       { value: "mercado", label: "Mercado financeiro" },

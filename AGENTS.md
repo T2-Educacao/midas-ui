@@ -6,11 +6,11 @@ Este repositório é o **Midas**, design system da T2 Educação, publicado como
 
 1. Leia `README.md` (estrutura e comandos) e `docs/decisoes/0001-arquitetura.md` (por que as coisas são como são).
 2. Para criar ou alterar componente, siga `docs/guias/criar-componente.md` à risca.
-3. Fontes da verdade (detalhes em `docs/decisoes/0002-tokens-e-componentes.md`):
-   - **componentes, ícones, tipografia, espaçamento e raios**: o Figma do Midas (páginas de componentes, Icons e Design Tokens; ignore Cover, Foundation, Templates e a página Colors);
-   - **cores**: as da hub (`hub-t2/styles/ds-globals.css`), já em `src/styles/theme.css`;
-   - **fonte**: Geist (interface) e JetBrains Mono (só para técnico: IDs, valores, código), como no Figma.
-   Não use outros design systems da T2 como referência (design-skill, DS-T2 Clareza).
+3. Fontes da verdade (detalhes em `docs/decisoes/0004-design-system-t2-2027.md`):
+   - **cores, tipografia, raios, espaçamento, elevação, ícones e botões**: o Design System T2 2027 (repositório `T2-Educacao/design`, `public/ia.md`). A seção "Cores em produção" vence qualquer outro hex. Os valores por tema estão em `docs/ds-2027/tokens-theme.json` e em `src/styles/theme.css`;
+   - **componentes (anatomia, variantes, estados)**: o Figma do Midas (páginas de componentes);
+   - **fonte**: Geist (interface) e JetBrains Mono (só para dado: IDs, valores, código), pesos 400, 500 e 600, nunca bold.
+   Escuro é o tema padrão; o claro usa `#007595` para texto, link e borda de controle. Não existe tema azul. Não use outros design systems da T2 como referência (design-skill, DS-T2 Clareza).
 
 ## Comandos
 

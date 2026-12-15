@@ -42,7 +42,7 @@ describe("ChoiceChip", () => {
     );
     const chip = screen.getByRole("radio");
     expect(chip).toHaveClass("h-11", "bg-surface-muted", "rounded-pill");
-    expect(chip.className).toContain("data-[state=checked]:bg-action-primary-bg");
+    expect(chip.className).toContain("data-[state=checked]:bg-action-neutral-bg");
   });
 
   it("respeita disabled", async () => {

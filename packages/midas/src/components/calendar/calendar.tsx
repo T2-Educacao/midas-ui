@@ -18,7 +18,7 @@ export const calendarVariants = cva("group/calendar w-fit text-content-primary",
       brand:
         "[--calendar-fill:var(--midas-selection-fill)] [--calendar-on-fill:var(--midas-selection-on-fill)] [--calendar-strip:var(--midas-selection-bg)] [--calendar-today:var(--midas-selection-border)] [--calendar-today-content:var(--midas-selection-content)]",
       neutral:
-        "[--calendar-fill:var(--midas-action-primary-bg)] [--calendar-on-fill:var(--midas-action-primary-content)] [--calendar-strip:var(--midas-state-hover)] [--calendar-today:var(--midas-border-strong)] [--calendar-today-content:var(--midas-content-primary)]",
+        "[--calendar-fill:var(--midas-action-neutral-bg)] [--calendar-on-fill:var(--midas-action-neutral-content)] [--calendar-strip:var(--midas-state-hover)] [--calendar-today:var(--midas-border-strong)] [--calendar-today-content:var(--midas-content-primary)]",
     },
     size: {
       md: "[--cell-size:--spacing(10)] [--cell-text:var(--midas-font-size-sm)]",

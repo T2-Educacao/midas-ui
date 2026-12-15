@@ -18,7 +18,7 @@ export default function AgendaItemBasico() {
       <ul className="flex flex-col">
         <li>
           <AgendaItem asChild type="row" month="SET" day="02">
-            <a href="#prova">CPA-20</a>
+            <a href="#prova">C-Pro R</a>
           </AgendaItem>
         </li>
         <li>

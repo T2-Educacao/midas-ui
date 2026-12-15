@@ -71,7 +71,7 @@ Todas as partes aceitam `className` (o seu vence) e `ref`.
 | `size` | `"sm" \| "default" \| "s" \| "m" \| "l"` | `"default"` | `sm` e `default`: cards genéricos (padding 12/16px). `s`, `m`, `l` (Figma): padding 24/32/40px, raio `container`/`3xl`/`3xl`, título heading sm/md/lg |
 | `layout` | `"vertical" \| "horizontal" \| "overlay"` | `"vertical"` | Vertical para grades; horizontal para listas e busca; overlay para destaque (texto sobre a imagem com scrim) |
 | `surface` | `"solid" \| "glass"` | `"solid"` | Glass só sobre imagem, gradiente ou vídeo |
-| `hover` | `"none" \| "ring" \| "lift" \| "tint" \| "reveal"` | `"none"` | Ring (recomendado): borda Cyan + zoom da imagem + `elevation-raised`. Lift: cresce 1.03 + `elevation-overlay`. Tint: fundo `selection-bg`. Reveal: a mídia fica translúcida (posicione um botão central) |
+| `hover` | `"none" \| "ring" \| "lift" \| "tint" \| "reveal"` | `"none"` | Ring (recomendado): borda no acento + zoom da imagem + `elevation-raised`. Lift: cresce 1.03 + `elevation-overlay`. Tint: fundo `selection-bg`. Reveal: a mídia fica translúcida (posicione um botão central) |
 
 ### Partes
 

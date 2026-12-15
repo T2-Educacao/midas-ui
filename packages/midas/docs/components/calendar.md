@@ -20,7 +20,7 @@ Aceita todas as props do [DayPicker](https://daypicker.dev/api) mais:
 | `mode` | `"single" \| "multiple" \| "range"` | | Seleção |
 | `selected` / `onSelect` | | | Valor (`Date`, `Date[]` ou `DateRange`) |
 | `size` | `"md" \| "lg"` | `"md"` | Célula 40px ou 44px (mobile) |
-| `tone` | `"brand" \| "neutral"` | `"brand"` | Seleção em cyan ou preto/branco |
+| `tone` | `"brand" \| "neutral"` | `"brand"` | Seleção no acento ou neutro invertido |
 | `appearance` | `"plain" \| "solid" \| "glass"` | `"plain"` | `plain` sem moldura (dentro de popover); `solid` com borda e sombra de overlay; `glass` sobre mídia |
 | `numberOfMonths` | `number` | `1` | Meses lado a lado |
 | `captionLayout` | `"label" \| "dropdown" \| ...` | `"label"` | Dropdown de mês/ano (exige `startMonth`/`endMonth`) |
@@ -35,7 +35,7 @@ Aceita todas as props do [DayPicker](https://daypicker.dev/api) mais:
 |---|---|
 | Hover | fundo `overlay-hover` |
 | Hoje | contorno (`selection-border`) e número em `selection-content` |
-| Selecionado / início / fim | círculo `selection-fill` (Brand) ou `action-primary` (Neutral) |
+| Selecionado / início / fim | círculo `selection-fill` (Brand) ou `action-neutral` (Neutral) |
 | Meio da faixa | faixa suave `selection-bg` (Brand) ou `state-hover` (Neutral) |
 | Desabilitado | riscado |
 | Fora do mês | `content-secondary` |

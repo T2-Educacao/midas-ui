@@ -36,7 +36,7 @@ Aceita todas as props de `<a>` mais:
 |---|---|---|---|
 | `variant` | `"inline" \| "standalone" \| "subtle"` | `"inline"` | Forma do link |
 | `size` | `"sm" \| "md" \| "lg"` | `"md"` | 14, 16 e 18px (inline) |
-| `tone` | `"brand" \| "neutral" \| "media"` | `"brand"` | Cyan, texto neutro ou claro sobre mídia |
+| `tone` | `"brand" \| "neutral" \| "media"` | `"brand"` | Acento, texto neutro ou claro sobre mídia |
 | `external` | `boolean` | `false` | `target="_blank"`, `rel="noopener noreferrer"`, ícone de abrir e texto para leitor de tela |
 | `showIcon` | `boolean` | `true` em `standalone` ou `external` | Mostra o ícone |
 | `icon` | `ReactNode` | | Ícone Tabler próprio no lugar do padrão |

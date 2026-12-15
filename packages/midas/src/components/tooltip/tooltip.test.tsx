@@ -21,7 +21,7 @@ function Exemplo() {
       <TooltipTrigger>Detalhes</TooltipTrigger>
       <TooltipContent>
         <TooltipTitle>16 jul 2026</TooltipTitle>
-        <TooltipItem label="Gestão de risco" value="50" color="#009adb" />
+        <TooltipItem label="Gestão de risco" value="50" color="#00a6f4" />
         <TooltipItem label="Análise de investimentos" value="30" indicator="line" />
         <TooltipFooter>
           <span>Total</span>
@@ -47,11 +47,11 @@ describe("Tooltip", () => {
   });
 
   it("TooltipItem mostra indicador, rótulo e valor", () => {
-    render(<TooltipItem label="Gestão de risco" value="50" color="#009adb" />);
+    render(<TooltipItem label="Gestão de risco" value="50" color="#00a6f4" />);
     const item = screen.getByText("Gestão de risco").parentElement as HTMLElement;
     expect(item.querySelector("[data-indicator=dot]")).not.toBeNull();
     expect(screen.getByText("50")).toBeInTheDocument();
-    expect(item.style.getPropertyValue("--midas-tooltip-color")).toBe("#009adb");
+    expect(item.style.getPropertyValue("--midas-tooltip-color")).toBe("#00a6f4");
   });
 
   it("TooltipItem aceita indicador em linha ou sem indicador", () => {

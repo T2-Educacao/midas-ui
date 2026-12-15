@@ -70,13 +70,10 @@ AvatarImage.displayName = "AvatarImage";
 
 const fallbackColors = [
   "bg-chart-1",
-  "bg-chart-2",
   "bg-chart-3",
   "bg-chart-4",
-  "bg-chart-5",
-  "bg-chart-6",
-  "bg-chart-7",
-  "bg-chart-8",
+  "bg-brand-primary",
+  "bg-status-warning-fill",
 ];
 
 const colorFor = (source: string) => {
@@ -160,7 +157,7 @@ export const AvatarBadge = React.forwardRef<HTMLSpanElement, AvatarBadgeProps>(
         {hasCustomChildren ? (
           children
         ) : resolved === "verified" ? (
-          <IconCheck aria-hidden="true" stroke={3} />
+          <IconCheck aria-hidden="true" stroke={2} />
         ) : resolved === "busy" ? (
           <span aria-hidden="true" className="h-0.5 w-1/2 rounded-xs bg-status-danger-on-fill" />
         ) : null}

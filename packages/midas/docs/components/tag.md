@@ -16,7 +16,7 @@ import { IconFlame } from "@t2-educacao/midas/icons";
 
 <Tag>Renda fixa</Tag>
 <Tag tone="success" icon={<IconFlame />}>Em alta</Tag>
-<Tag tone="brand" size="md" onRemove={() => remover("cpa")}>CPA-20</Tag>
+<Tag tone="brand" size="md" onRemove={() => remover("cpa")}>C-Pro R</Tag>
 ```
 
 ## Props (Tag)

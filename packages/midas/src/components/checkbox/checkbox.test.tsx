@@ -43,7 +43,7 @@ describe("Checkbox", () => {
     );
     expect(screen.getByRole("checkbox", { name: "G" })).toHaveClass(
       "size-6",
-      "data-[state=checked]:bg-action-primary-bg",
+      "data-[state=checked]:bg-action-neutral-bg",
     );
   });
 

@@ -25,9 +25,15 @@ describe("IconButton", () => {
         <IconButton aria-label="XL" size="xl" />
       </div>,
     );
-    expect(screen.getByRole("button", { name: "XS" })).toHaveClass("size-control-xs", "rounded-xs");
+    expect(screen.getByRole("button", { name: "XS" })).toHaveClass(
+      "size-control-xs",
+      "rounded-control",
+    );
     expect(screen.getByRole("button", { name: "LG" })).toHaveClass("size-control-lg");
-    expect(screen.getByRole("button", { name: "XL" })).toHaveClass("size-control-xl", "rounded-md");
+    expect(screen.getByRole("button", { name: "XL" })).toHaveClass(
+      "size-control-xl",
+      "rounded-control",
+    );
   });
 
   it("shape circle fica totalmente redondo e variant muda o estilo", () => {

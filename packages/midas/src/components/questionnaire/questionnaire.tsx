@@ -219,7 +219,7 @@ export function Questionnaire({
             key={q.id}
             className={cn(
               "h-1.5 flex-1 rounded-full bg-muted transition-colors duration-300 motion-reduce:transition-none",
-              index <= step && "bg-primary",
+              index <= step && "bg-selection-fill",
             )}
           />
         ))}
@@ -285,7 +285,7 @@ export function Questionnaire({
               skipped: false,
             })
           }
-          className="h-8 w-full min-w-0 rounded-lg border border-input bg-transparent px-2.5 py-1 text-sm text-foreground outline-none transition-[color,border-color,box-shadow] duration-150 placeholder:text-muted-foreground focus-visible:border-ring focus-visible:ring-3 focus-visible:ring-ring/50 motion-reduce:transition-none dark:bg-input/30"
+          className="h-control-md w-full min-w-0 rounded-control border border-border-default bg-field-bg px-2.5 py-1 text-body-sm text-content-primary outline-none transition-[color,background-color,border-color,box-shadow] duration-150 placeholder:text-content-secondary hover:bg-field-bg-hover focus-visible:focus-ring motion-reduce:transition-none"
         />
       )}
       {error && (
@@ -394,7 +394,7 @@ export function QuestionnaireChoice({
       className={cn(
         "group/choice flex min-h-11 cursor-pointer items-center gap-2.5 rounded-lg border border-border px-3 py-2.5",
         "transition-[color,background-color,border-color,box-shadow] duration-150 motion-reduce:transition-none",
-        "hover:bg-accent/50 has-checked:border-primary/40 has-checked:bg-accent",
+        "hover:bg-accent/50 has-checked:border-selection-border has-checked:bg-selection-bg",
         "has-focus-visible:border-ring has-focus-visible:ring-3 has-focus-visible:ring-ring/50",
         "has-disabled:cursor-not-allowed has-disabled:opacity-50",
       )}
@@ -412,9 +412,9 @@ export function QuestionnaireChoice({
       <span
         aria-hidden
         data-slot="questionnaire-choice-indicator"
-        className="flex size-4 shrink-0 items-center justify-center rounded-full border border-input bg-background transition-colors dark:border-muted-foreground/50 group-has-checked/choice:border-primary dark:group-has-checked/choice:border-primary group-has-checked/choice:bg-primary"
+        className="flex size-4 shrink-0 items-center justify-center rounded-full border border-border-default bg-field-bg transition-colors group-has-checked/choice:border-selection-fill group-has-checked/choice:bg-selection-fill"
       >
-        <span className="size-2 rounded-full bg-primary-foreground opacity-0 group-has-checked/choice:opacity-100" />
+        <span className="size-2 rounded-full bg-selection-on-fill opacity-0 group-has-checked/choice:opacity-100" />
       </span>
       <span className="flex min-w-0 flex-1 flex-col gap-0.5">
         <span className="text-sm font-medium text-foreground">{option.label}</span>

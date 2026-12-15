@@ -21,8 +21,8 @@ const perguntas: QuestionnaireQuestion[] = [
     description: "Vamos montar seu plano de estudos.",
     options: [
       { value: "cpa", label: "CPA" },
-      { value: "cpro-r", label: "CPRO-R" },
-      { value: "cpro-i", label: "CPRO-I" },
+      { value: "cpro-r", label: "C-Pro R" },
+      { value: "cpro-i", label: "C-Pro I" },
     ],
   },
   {
@@ -108,7 +108,7 @@ type QuestionnaireAnswers = Record<string, { values: string[]; other?: string; s
 ```tsx
 {
   id: "modulo",
-  title: "Qual módulo da CPRO-R?",
+  title: "Qual módulo da C-Pro R?",
   when: (respostas) => respostas.certificacao?.values[0] === "cpro-r",
   options: [...],
 }

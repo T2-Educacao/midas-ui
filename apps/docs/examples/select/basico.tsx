@@ -19,8 +19,8 @@ export default function SelectBasico() {
         <SelectGroup>
           <SelectLabel>Bancárias</SelectLabel>
           <SelectItem value="cpa">CPA</SelectItem>
-          <SelectItem value="cpro-r">CPRO-R</SelectItem>
-          <SelectItem value="cpro-i">CPRO-I</SelectItem>
+          <SelectItem value="cpro-r">C-Pro R</SelectItem>
+          <SelectItem value="cpro-i">C-Pro I</SelectItem>
         </SelectGroup>
         <SelectSeparator />
         <SelectGroup>

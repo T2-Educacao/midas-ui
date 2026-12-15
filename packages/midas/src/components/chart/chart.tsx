@@ -28,7 +28,7 @@ const multiSeriesColors = [
 export function chartSeriesColor(index: number, palette: ChartPalette = "multi"): string {
   if (palette === "brand") {
     const share = Math.max(100 - index * 25, 25);
-    return `color-mix(in oklab, var(--midas-chart-1) ${share}%, transparent)`;
+    return `color-mix(in oklab, var(--midas-brand-content) ${share}%, transparent)`;
   }
   if (palette === "neutral") {
     const share = Math.max(80 - index * 20, 20);

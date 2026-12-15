@@ -39,7 +39,7 @@ import {
     </BreadcrumbItem>
     <BreadcrumbSeparator />
     <BreadcrumbItem>
-      <BreadcrumbLink href="/cursos/cpa-20">Preparatório CPA-20</BreadcrumbLink>
+      <BreadcrumbLink href="/cursos/cpro-r">Preparatório C-Pro R</BreadcrumbLink>
     </BreadcrumbItem>
     <BreadcrumbSeparator />
     <BreadcrumbItem>
@@ -61,7 +61,7 @@ Todas as partes aceitam `className` (o seu vence) e `ref`. `BreadcrumbLink`, `Br
 
 | Prop | Tipo | Padrão | Descrição |
 |---|---|---|---|
-| `tone` | `"neutral" \| "brand" \| "media"` | `"neutral"` | Brand destaca o hover em Cyan. Media funciona sobre imagens e Heroes |
+| `tone` | `"neutral" \| "brand" \| "media"` | `"neutral"` | Brand destaca o hover no acento. Media funciona sobre imagens e Heroes |
 | `separator` | `"chevron" \| "slash"` | `"chevron"` | Slash para contextos técnicos ou densos |
 | `contained` | `boolean` | `false` | Trilha numa pílula com fundo (Figma: Type Contained) |
 | `aria-label` | `string` | `"Trilha de navegação"` | Nome acessível do nav |
@@ -130,7 +130,7 @@ Default em `content-secondary`, Hover em `content-primary` (ou `content-link` no
 
 ```tsx
 <Breadcrumb>
-  <BreadcrumbBack href="/cursos/cpa-20/modulo-3">Módulo 3</BreadcrumbBack>
+  <BreadcrumbBack href="/cursos/cpro-r/modulo-3">Módulo 3</BreadcrumbBack>
 </Breadcrumb>
 ```
 
@@ -144,7 +144,7 @@ Default em `content-secondary`, Hover em `content-primary` (ou `content-link` no
     </DropdownMenuTrigger>
     <DropdownMenuContent align="start">
       <DropdownMenuItem>Cursos</DropdownMenuItem>
-      <DropdownMenuItem>Preparatório CPA-20</DropdownMenuItem>
+      <DropdownMenuItem>Preparatório C-Pro R</DropdownMenuItem>
     </DropdownMenuContent>
   </DropdownMenu>
 </BreadcrumbItem>

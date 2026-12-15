@@ -41,7 +41,7 @@ Combine o sino com [Popover](./popover.md) (dropdown) ou Dialog/Sheet (drawer):
             <strong>Ana Lima</strong> mencionou você em Come-cotas na prática
           </NotificationItem>
           <NotificationItem type="exam" meta="31 out · 14h · São Paulo" action={<Button size="xs" variant="outline">Ver local</Button>}>
-            Sua prova CPA-20 é em 23 dias
+            Sua prova C-Pro R é em 23 dias
           </NotificationItem>
         </NotificationGroup>
       </NotificationCenterContent>
@@ -63,7 +63,7 @@ NotificationItem:
 | Prop | Tipo | Padrão | Descrição |
 |---|---|---|---|
 | `type` | `"mention" \| "comment" \| "course" \| "exam" \| "achievement" \| "system"` | `"mention"` | Define o ícone e a cor do tile quando não há `leading` |
-| `unread` | `boolean` | `false` | Ponto ciano e fundo leve |
+| `unread` | `boolean` | `false` | Ponto no acento e fundo leve |
 | `leading` | `ReactNode` | | Substitui o tile (ex.: Avatar para Mention/Comment) |
 | `children` | `ReactNode` | | Mensagem. Nome de quem agiu em `<strong>` (semibold) |
 | `quote` | `ReactNode` | | Trecho citado |

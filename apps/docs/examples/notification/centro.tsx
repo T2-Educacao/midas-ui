@@ -37,11 +37,11 @@ export default function NotificationCentro() {
               >
                 <strong>Ana Lima</strong> mencionou você em Come-cotas na prática
               </NotificationItem>
-              <NotificationItem type="course" unread meta="há 3 h · Preparatório CPA-20">
+              <NotificationItem type="course" unread meta="há 3 h · Preparatório C-Pro R">
                 Nova aula liberada: Tributação de fundos
               </NotificationItem>
               <NotificationItem type="exam" meta="31 out · 14h · São Paulo">
-                Sua prova CPA-20 é em 23 dias
+                Sua prova C-Pro R é em 23 dias
               </NotificationItem>
             </NotificationGroup>
             <NotificationGroup label="ESTA SEMANA">

@@ -30,7 +30,7 @@ export const spinnerVariants = cva("inline-flex shrink-0", {
     {
       variant: "ring",
       tone: "brand",
-      className: "border-border-default border-t-action-accent-bg",
+      className: "border-border-default border-t-selection-fill",
     },
     {
       variant: "ring",
@@ -43,7 +43,7 @@ export const spinnerVariants = cva("inline-flex shrink-0", {
       className: "border-material-on-media-content/30 border-t-material-on-media-content",
     },
     { variant: "dots", tone: "current", className: "text-current" },
-    { variant: "dots", tone: "brand", className: "text-action-accent-bg" },
+    { variant: "dots", tone: "brand", className: "text-selection-fill" },
     { variant: "dots", tone: "neutral", className: "text-content-primary" },
     { variant: "dots", tone: "media", className: "text-material-on-media-content" },
   ],

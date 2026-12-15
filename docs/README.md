@@ -6,6 +6,8 @@ Documentação para quem **mantém** o Midas. A documentação de quem **usa** o
 |---|---|
 | [decisoes/0001-arquitetura.md](decisoes/0001-arquitetura.md) | Por que o Midas é construído assim (registro de decisões) |
 | [decisoes/0002-tokens-e-componentes.md](decisoes/0002-tokens-e-componentes.md) | Fontes da verdade de tokens, cores, ícones e componentes |
+| [decisoes/0003-icones-tabler.md](decisoes/0003-icones-tabler.md) | Ícones: só Tabler |
+| [decisoes/0004-design-system-t2-2027.md](decisoes/0004-design-system-t2-2027.md) | Design System T2 2027: cores, temas e botões |
 | [guias/criar-componente.md](guias/criar-componente.md) | Passo a passo e checklist para novos componentes |
 | [guias/publicar-no-npm.md](guias/publicar-no-npm.md) | Primeira publicação, automação e fluxo de versões |
 | [guias/conectar-figma-mcp.md](guias/conectar-figma-mcp.md) | Ligar o Figma ao Claude Code |

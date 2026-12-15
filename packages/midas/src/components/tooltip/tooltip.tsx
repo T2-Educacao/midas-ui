@@ -62,7 +62,7 @@ export const tooltipVariants = cva("border text-label-sm", {
   variants: {
     appearance: {
       inverse:
-        "border-transparent bg-action-primary-bg text-action-primary-content shadow-elevation-raised",
+        "border-transparent bg-action-neutral-bg text-action-neutral-content shadow-elevation-raised",
       light:
         "border-border-subtle bg-overlay-surface text-content-primary shadow-elevation-overlay",
       glass:
@@ -73,7 +73,7 @@ export const tooltipVariants = cva("border text-label-sm", {
 });
 
 const tooltipArrowFill = {
-  inverse: "fill-action-primary-bg",
+  inverse: "fill-action-neutral-bg",
   light: "fill-overlay-surface",
   glass: "fill-material-glass-surface",
 };

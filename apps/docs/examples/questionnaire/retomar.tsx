@@ -8,8 +8,8 @@ const perguntas: QuestionnaireQuestion[] = [
     title: "Qual certificação você vai tirar?",
     options: [
       { value: "cpa", label: "CPA" },
-      { value: "cpro-r", label: "CPRO-R" },
-      { value: "cpro-i", label: "CPRO-I" },
+      { value: "cpro-r", label: "C-Pro R" },
+      { value: "cpro-i", label: "C-Pro I" },
     ],
   },
   {

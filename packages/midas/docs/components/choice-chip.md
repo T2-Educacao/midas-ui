@@ -22,7 +22,7 @@ Respostas curtas e filtros ("Renda fixa", "Ações"). Single = uma escolha; Mult
 | `onValueChange` | `(value) => void` | | Recebe `string` (single) ou `string[]` (multiple) |
 | `size` | `"md" \| "lg"` | `"md"` | 36 ou 44px |
 | `appearance` | `"outline" \| "filled" \| "glass"` | `"outline"` | Estilo |
-| `tone` | `"brand" \| "neutral"` | `"brand"` | Selecionado ciano ou preto/branco |
+| `tone` | `"brand" \| "neutral"` | `"brand"` | Selecionado no acento ou neutro invertido |
 | `disabled` | `boolean` | | Desabilita todos |
 | `aria-label` | `string` | | Obrigatório (nome do grupo) |
 

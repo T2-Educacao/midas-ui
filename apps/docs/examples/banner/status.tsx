@@ -8,7 +8,7 @@ export default function BannerStatus() {
       <Banner
         layout="inline"
         status="info"
-        title="Nova trilha CEA disponível."
+        title="Nova trilha C-Pro I disponível."
         action={<BannerAction>Ver trilha</BannerAction>}
         onClose={() => {}}
       >
@@ -17,7 +17,7 @@ export default function BannerStatus() {
       <Banner
         layout="inline"
         status="success"
-        title="Certificado CPA-20 emitido!"
+        title="Certificado C-Pro R emitido!"
         action={<BannerAction>Baixar</BannerAction>}
       >
         Já está disponível para download.

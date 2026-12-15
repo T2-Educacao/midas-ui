@@ -164,7 +164,7 @@ const indicatorBase =
   "mt-0.5 ms-auto flex size-5 shrink-0 items-center justify-center border border-border-default bg-surface-canvas transition-[background-color,border-color] duration-150 motion-reduce:transition-none";
 
 const indicatorChecked =
-  "group-data-[state=checked]/choice-card:border-selection-fill group-data-[state=checked]/choice-card:bg-selection-fill group-data-[state=checked]/choice-card:text-selection-on-fill group-data-[tone=neutral]/choice-card:group-data-[state=checked]/choice-card:border-action-primary-bg group-data-[tone=neutral]/choice-card:group-data-[state=checked]/choice-card:bg-action-primary-bg group-data-[tone=neutral]/choice-card:group-data-[state=checked]/choice-card:text-action-primary-content group-disabled/choice-card:border-disabled-border group-disabled/choice-card:bg-disabled-bg";
+  "group-data-[state=checked]/choice-card:border-selection-fill group-data-[state=checked]/choice-card:bg-selection-fill group-data-[state=checked]/choice-card:text-selection-on-fill group-data-[tone=neutral]/choice-card:group-data-[state=checked]/choice-card:border-action-neutral-bg group-data-[tone=neutral]/choice-card:group-data-[state=checked]/choice-card:bg-action-neutral-bg group-data-[tone=neutral]/choice-card:group-data-[state=checked]/choice-card:text-action-neutral-content group-disabled/choice-card:border-disabled-border group-disabled/choice-card:bg-disabled-bg";
 
 function useCardStyle(props: ChoiceCardStyle) {
   const context = React.useContext(ChoiceCardContext);
@@ -219,7 +219,7 @@ export const ChoiceCard = React.forwardRef<
               className={cn(indicatorBase, "rounded-pill", indicatorChecked)}
             >
               <RadioGroupPrimitive.Indicator className="flex items-center justify-center">
-                <span className="size-2 rounded-pill bg-selection-on-fill group-data-[tone=neutral]/choice-card:bg-action-primary-content" />
+                <span className="size-2 rounded-pill bg-selection-on-fill group-data-[tone=neutral]/choice-card:bg-action-neutral-content" />
               </RadioGroupPrimitive.Indicator>
             </span>
           }
@@ -271,7 +271,7 @@ export const ChoiceCardCheckbox = React.forwardRef<
               className={cn(indicatorBase, "rounded-xs", indicatorChecked)}
             >
               <CheckboxPrimitive.Indicator className="flex items-center justify-center">
-                <IconCheck stroke={3} className="size-icon-xs" />
+                <IconCheck stroke={2} className="size-icon-xs" />
               </CheckboxPrimitive.Indicator>
             </span>
           }

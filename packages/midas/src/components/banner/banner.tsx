@@ -23,7 +23,7 @@ export const bannerVariants = cva("flex w-full items-center gap-3 border", {
     },
     appearance: {
       subtle: "",
-      inverse: "border-action-primary-bg-hover bg-action-primary-bg text-action-primary-content",
+      inverse: "border-action-neutral-bg-hover bg-action-neutral-bg text-action-neutral-content",
     },
     layout: {
       full: "border-x-0 border-t-0 py-2 ps-6 pe-4",
@@ -127,7 +127,7 @@ export const Banner = React.forwardRef<HTMLDivElement, BannerProps>(
           data-slot="banner-icon"
           className={cn(
             "inline-flex shrink-0 items-center [&>svg]:size-icon-md",
-            appearance === "inverse" ? "text-action-primary-content" : iconTone[resolvedStatus],
+            appearance === "inverse" ? "text-action-neutral-content" : iconTone[resolvedStatus],
           )}
         >
           {icon ?? statusIcon[resolvedStatus]}

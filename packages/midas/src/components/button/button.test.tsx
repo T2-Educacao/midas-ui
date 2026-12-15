@@ -14,6 +14,18 @@ describe("Button", () => {
     expect(button).toHaveClass("bg-action-primary-bg", "h-control-md");
   });
 
+  it("usa o primário do DS 2027: contorno no acento que enche no hover", () => {
+    render(<Button>Continuar</Button>);
+    expect(screen.getByRole("button", { name: "Continuar" })).toHaveClass(
+      "border-action-primary-border",
+      "bg-action-primary-bg",
+      "text-action-primary-content",
+      "hover:bg-action-primary-bg-hover",
+      "hover:text-action-primary-content-hover",
+      "rounded-control",
+    );
+  });
+
   it("aplica variante, tamanho e formato arredondado", () => {
     render(
       <Button variant="destructive" size="lg" rounded>
@@ -171,7 +183,7 @@ describe("Button", () => {
     expect(screen.getByRole("button", { name: "Mais" })).toHaveClass("hover:bg-state-hover");
   });
 
-  it("aplica a escala de tamanhos do Figma (xs a xl) com raios por tamanho", () => {
+  it("aplica a escala de tamanhos (xs a xl) com o raio de controle 6 em todas", () => {
     render(
       <div>
         <Button size="xs">XS</Button>
@@ -179,12 +191,18 @@ describe("Button", () => {
         <Button size="xl">XL</Button>
       </div>,
     );
-    expect(screen.getByRole("button", { name: "XS" })).toHaveClass("h-control-xs", "rounded-xs");
+    expect(screen.getByRole("button", { name: "XS" })).toHaveClass(
+      "h-control-xs",
+      "rounded-control",
+    );
     expect(screen.getByRole("button", { name: "MD" })).toHaveClass(
       "h-control-md",
       "rounded-control",
     );
-    expect(screen.getByRole("button", { name: "XL" })).toHaveClass("h-control-xl", "rounded-md");
+    expect(screen.getByRole("button", { name: "XL" })).toHaveClass(
+      "h-control-xl",
+      "rounded-control",
+    );
   });
 
   it("aplica variantes expressivas sobre mídia", () => {

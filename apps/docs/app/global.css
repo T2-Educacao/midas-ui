@@ -7,10 +7,14 @@
 @source "../examples";
 
 :root,
+.light,
 [data-theme="light"],
 .dark,
 [data-theme="dark"],
 [data-theme="dark-blue"],
+:root #nd-sidebar,
+.light #nd-sidebar,
+[data-theme="light"] #nd-sidebar,
 .dark #nd-sidebar,
 [data-theme="dark"] #nd-sidebar,
 [data-theme="dark-blue"] #nd-sidebar {
@@ -48,7 +52,7 @@ kbd {
 
 * {
   scrollbar-width: thin;
-  scrollbar-color: color-mix(in srgb, var(--midas-primary) 45%, transparent) transparent;
+  scrollbar-color: color-mix(in srgb, var(--midas-brand-content) 45%, transparent) transparent;
 }
 
 html > body[data-scroll-locked] {

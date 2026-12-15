@@ -173,7 +173,7 @@ export const tabsTriggerVariants = cva(
         type: "pill",
         tone: "neutral",
         className:
-          "data-[state=active]:bg-action-primary-bg data-[state=active]:text-action-primary-content",
+          "data-[state=active]:bg-action-neutral-bg data-[state=active]:text-action-neutral-content",
       },
       {
         type: "segmented",

@@ -1,6 +1,6 @@
 ---
 title: "Header"
-description: "Barra superior do produto e do site. Estilos transparent, glass, solid e floating; links são NavItem type header (ativo com traço Cyan); altura de 56px no mobile e 64px no desktop; luz Cyan opcional."
+description: "Barra superior do produto e do site. Estilos transparent, glass, solid e floating; links são NavItem type header (ativo com traço no acento); altura de 56px no mobile e 64px no desktop; luz no acento opcional."
 ---
 
 ```tsx
@@ -52,7 +52,7 @@ Todas as partes aceitam `className` (o seu vence) e `ref`.
 | Prop | Tipo | Padrão | Descrição |
 |---|---|---|---|
 | `variant` | `"transparent" \| "glass" \| "solid" \| "floating"` | `"transparent"` | Estilo do Figma |
-| `showLight` | `boolean` | `false` | Spot Cyan suave sob o item ativo (use com moderação) |
+| `showLight` | `boolean` | `false` | Spot no acento suave sob o item ativo (use com moderação) |
 
 ### HeaderNav / HeaderNavItem
 

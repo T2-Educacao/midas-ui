@@ -44,7 +44,7 @@ Aceita `className` (o seu vence), `ref` e as props de `div`.
 | `children` | `ReactNode` | | Título (com `asChild`, o elemento filho) |
 | `description` | `ReactNode` | | Texto de apoio (não usado com `asChild`) |
 | `type` | `"card" \| "row"` | `"card"` | Card: com borda e `elevation-card`. Row: linha sem contêiner |
-| `today` | `boolean` | `false` | Estado Today: selo em `action-accent-bg` (ou `action-primary-bg` no neutral), `aria-current="date"` |
+| `today` | `boolean` | `false` | Estado Today: selo em `action-accent-bg` (ou `action-neutral-bg` no neutral), `aria-current="date"` |
 | `tone` | `"brand" \| "neutral"` | `"brand"` | Cor do estado Today |
 | `asChild` | `boolean` | `false` | Renderiza o filho (`<a>`, `<button>`); o selo vai para dentro dele |
 

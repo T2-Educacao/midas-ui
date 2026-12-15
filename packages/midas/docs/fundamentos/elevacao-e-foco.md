@@ -26,7 +26,7 @@ O anel de foco do Midas é **borda de 1px + halo suave de 4px** ao redor. Os hal
 
 | Variante | Classe utilitária | Borda | Halo | Quando usar |
 |---|---|---|---|---|
-| Brand | `focus-ring` | `focus-ring` (Cyan) | `focus-halo` (Cyan translúcido) | Padrão de campos e controles |
+| Brand | `focus-ring` | `focus-ring` (acento; ciano escuro no claro) | `focus-halo` (acento translúcido) | Padrão de campos e controles |
 | Danger | `focus-ring-danger` | `status-danger-fill` | `focus-halo-danger` | Campo em erro |
 | Neutral | `focus-ring-neutral` | `border-strong` (borda neutra) | `focus-halo-neutral` (preto no Light, branco nos escuros) | Itens sobre mídia ou controles neutros |
 
@@ -36,7 +36,7 @@ Cada uma tem também a sombra isolada: `shadow-focus-ring`, `shadow-focus-ring-d
 <input className="border border-border-default outline-none focus-visible:focus-ring aria-invalid:focus-visible:focus-ring-danger" />
 ```
 
-Foco tem prioridade sobre hover. O contraste da borda de foco é ≥ 3:1 nos três temas. Nunca remova o anel de foco sem substituí-lo.
+Foco tem prioridade sobre hover. O contraste da borda de foco é ≥ 3:1 nos dois temas. Nunca remova o anel de foco sem substituí-lo.
 
 ## Blur
 
@@ -60,7 +60,7 @@ Superfícies translúcidas **só sobre mídia** (imagem, vídeo, gradiente). Mai
 | `material-sheen` | `material/sheen` | Acabamento flat para botões sólidos/degradê: brilho de 1px no topo + sombra mínima |
 | `material-raised-button` | `material/raised-button` | Botões sólidos com leve relevo (Secondary, On media, Gradient): brilho superior + `elevation-card` |
 
-Cores dos materiais (tokens, veja [Cores](./cores.md)): `bg-material-scrim-bg` (frosted escuro), `bg-material-tint-bg` (frosted Cyan, usar com `material-frosted`), `bg-material-on-media-bg` + `text-material-on-media-bg-content` (botão sólido claro sobre foto), `text-material-on-media-content` (texto sobre mídia escura), `bg-material-glass-surface` (vidro com texto, contraste ≥ 4,5:1).
+Cores dos materiais (tokens, veja [Cores](./cores.md)): `bg-material-scrim-bg` (frosted escuro), `bg-material-tint-bg` (frosted no acento, usar com `material-frosted`), `bg-material-on-media-bg` + `text-material-on-media-bg-content` (botão sólido claro sobre foto), `text-material-on-media-content` (texto sobre mídia escura), `bg-material-glass-surface` (vidro com texto, contraste ≥ 4,5:1).
 
 ```tsx
 <div className="relative">

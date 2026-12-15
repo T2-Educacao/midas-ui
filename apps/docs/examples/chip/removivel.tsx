@@ -4,7 +4,7 @@ import { Chip } from "@t2-educacao/midas";
 import * as React from "react";
 
 export default function ChipRemovivel() {
-  const [tags, setTags] = React.useState(["CPA", "CEA", "CFP"]);
+  const [tags, setTags] = React.useState(["CPA", "C-Pro I", "CFP®"]);
 
   return (
     <div className="flex flex-wrap items-center gap-2">

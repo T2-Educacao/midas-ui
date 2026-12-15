@@ -22,7 +22,7 @@ describe("Spinner", () => {
 
   it("aplica tamanho e tom", () => {
     render(<Spinner size="xl" tone="brand" />);
-    expect(screen.getByRole("status")).toHaveClass("size-12", "border-t-action-accent-bg");
+    expect(screen.getByRole("status")).toHaveClass("size-12", "border-t-selection-fill");
   });
 
   it("tom media usa tokens de material sobre mídia", () => {

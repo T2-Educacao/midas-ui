@@ -64,7 +64,7 @@ export const Slider = React.forwardRef<
             data-slot="slider-range"
             className={cn(
               "absolute data-[orientation=horizontal]:h-full data-[orientation=vertical]:w-full",
-              tone === "neutral" ? "bg-action-primary-bg" : "bg-action-accent-bg",
+              tone === "neutral" ? "bg-action-neutral-bg" : "bg-action-accent-bg",
               "group-data-[disabled]/slider:bg-content-disabled",
             )}
           />

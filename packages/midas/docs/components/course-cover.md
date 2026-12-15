@@ -29,9 +29,9 @@ Exporta `courseCoverVariants`. Aceita `className` e `ref`.
 
 ```tsx
 <CourseCover
-  src="/cursos/cpa-20.jpg"
+  src="/cursos/cpro-r.jpg"
   eyebrow="CURSO"
-  title="Preparatório CPA-20"
+  title="Preparatório C-Pro R"
   badge={<Badge>Novo</Badge>}
   progress={40}
 />

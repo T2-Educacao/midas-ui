@@ -2,12 +2,12 @@ import { readFileSync } from "node:fs";
 import { join } from "node:path";
 import { describe, expect, it } from "vitest";
 
-type Mode = "Light" | "Dark" | "Dark Blue";
+type Mode = "Light" | "Dark";
 
-const modes: Mode[] = ["Light", "Dark", "Dark Blue"];
+const modes: Mode[] = ["Light", "Dark"];
 
 const tokens = JSON.parse(
-  readFileSync(join(__dirname, "../../../../docs/figma/tokens-theme.json"), "utf8"),
+  readFileSync(join(__dirname, "../../../../docs/ds-2027/tokens-theme.json"), "utf8"),
 ) as { token: string; modes: Record<Mode, { hex: string }> }[];
 
 const css = readFileSync(join(__dirname, "theme.css"), "utf8");
@@ -19,9 +19,8 @@ function blockOf(selector: string) {
 }
 
 const blocks: Record<Mode, string> = {
-  Light: blockOf(':root,\n[data-theme="light"]'),
-  Dark: blockOf('.dark,\n[data-theme="dark"]'),
-  "Dark Blue": blockOf('[data-theme="dark-blue"]'),
+  Light: blockOf('.light,\n[data-theme="light"]'),
+  Dark: blockOf(':root,\n.dark,\n[data-theme="dark"],\n[data-theme="dark-blue"]'),
 };
 
 const variable = (token: string) => `--midas-${token.replaceAll("/", "-")}`;
@@ -32,8 +31,8 @@ function valueIn(block: string, name: string) {
 }
 
 describe("theme.css", () => {
-  it("cobre os 86 tokens semânticos do Figma", () => {
-    expect(tokens).toHaveLength(86);
+  it("cobre os 98 tokens de cor do Design System T2 2027", () => {
+    expect(tokens).toHaveLength(98);
   });
 
   for (const mode of modes) {
@@ -45,6 +44,32 @@ describe("theme.css", () => {
       }
     });
   }
+
+  it("usa as cores em produção do DS 2027 no escuro", () => {
+    const dark = blocks.Dark;
+    expect(valueIn(dark, "--midas-surface-canvas")).toBe("#141517");
+    expect(valueIn(dark, "--midas-surface-default")).toBe("#1e2125");
+    expect(valueIn(dark, "--midas-content-primary")).toBe("#f2f4f6");
+    expect(valueIn(dark, "--midas-content-secondary")).toBe("#c2c8ce");
+    expect(valueIn(dark, "--midas-action-accent-bg")).toBe("#a9d5e8");
+    expect(valueIn(dark, "--midas-action-accent-content")).toBe("#17232c");
+    expect(valueIn(dark, "--midas-action-primary-border")).toBe("#a9d5e8");
+    expect(valueIn(dark, "--midas-action-primary-content-hover")).toBe("#081b26");
+  });
+
+  it("usa o ciano escuro em texto, link e borda de controle no claro", () => {
+    const light = blocks.Light;
+    expect(valueIn(light, "--midas-content-link")).toBe("#007595");
+    expect(valueIn(light, "--midas-focus-ring")).toBe("#007595");
+    expect(valueIn(light, "--midas-action-primary-border")).toBe("#007595");
+    expect(valueIn(light, "--midas-brand-content")).toBe("#007595");
+  });
+
+  it("não usa os azuis antigos como cor", () => {
+    for (const hex of ["#009ece", "#0084ca", "#00b8db", "#00d3f2", "#53eafd", "#0092b8"]) {
+      expect(css.toLowerCase()).not.toContain(hex);
+    }
+  });
 
   it("registra cada token como cor utilitária do Tailwind", () => {
     for (const { token } of tokens) {
@@ -72,15 +97,19 @@ describe("theme.css", () => {
     }
   });
 
-  it("liga a variante dark: aos dois temas escuros", () => {
-    expect(css).toContain('[data-theme="dark"]');
+  it("deixa o escuro como padrão e trata o antigo dark-blue como escuro", () => {
+    expect(css).toContain(':root,\n.dark,\n[data-theme="dark"],\n[data-theme="dark-blue"] {');
     expect(css).toContain('[data-theme="dark-blue"] *');
+    expect(css).toContain(':root:not(.light, [data-theme="light"])');
   });
 
-  it("define as escalas de raio do Figma", () => {
-    expect(css).toContain("--midas-radius-xl: 12px;");
+  it("define as escalas de raio do DS", () => {
+    expect(css).toContain("--midas-radius-sm: 6px;");
+    expect(css).toContain("--midas-radius-lg: 10px;");
     expect(css).toContain("--midas-radius-2xl: 14px;");
     expect(css).toContain("--midas-radius-3xl: 18px;");
     expect(css).toContain("--midas-radius-control: var(--midas-radius-sm);");
+    expect(css).toContain("--midas-radius-overlay: var(--midas-radius-lg);");
+    expect(css).toContain("--midas-radius-container: var(--midas-radius-2xl);");
   });
 });

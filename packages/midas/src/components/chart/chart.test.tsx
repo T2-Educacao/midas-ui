@@ -27,7 +27,7 @@ describe("ChartContainer", () => {
     expect(el).toHaveAttribute("data-slot", "chart-container");
     expect(el.className).toContain("extra");
     expect(el.style.getPropertyValue("--color-custo")).toBe("var(--midas-chart-5)");
-    expect(el.style.getPropertyValue("--color-receita")).toContain("--midas-chart-1");
+    expect(el.style.getPropertyValue("--color-receita")).toContain("--midas-brand-content");
     expect(ref.current).toBe(el);
   });
 
@@ -54,7 +54,7 @@ describe("chartSeriesColor", () => {
   it("cicla a paleta multi e usa tom único em brand", () => {
     expect(chartSeriesColor(0, "multi")).toBe("var(--midas-chart-1)");
     expect(chartSeriesColor(8, "multi")).toBe("var(--midas-chart-1)");
-    expect(chartSeriesColor(1, "brand")).toContain("--midas-chart-1");
+    expect(chartSeriesColor(1, "brand")).toContain("--midas-brand-content");
   });
 });
 

@@ -96,7 +96,7 @@ Também exporta `choiceCardVariants` (cva do visual base).
 |---|---|---|---|---|
 | `layout` | Group ou Card | `"horizontal" \| "vertical"` | `"horizontal"` | Horizontal para listas; vertical para grade de 2 colunas |
 | `appearance` | Group ou Card | `"outline" \| "filled" \| "glass"` | `"outline"` | Estilo |
-| `tone` | Group ou Card | `"brand" \| "neutral"` | `"brand"` | Selecionado ciano ou neutro |
+| `tone` | Group ou Card | `"brand" \| "neutral"` | `"brand"` | Selecionado no acento ou neutro |
 | `columns` | Group | `1 \| 2 \| 3` | `1` | Colunas da grade (empilha no mobile) |
 | `icon` | Card | `ReactNode` | | Ícone Tabler em quadro de 40px |
 | `illustration` | Card | `ReactNode` | | Ilustração em quadro de 72px |

@@ -56,7 +56,7 @@ Baseado nas [Tabs do Radix](https://www.radix-ui.com/primitives/docs/components/
 |---|---|---|---|
 | `variant` | `"underline" \| "pill" \| "segmented" \| "plain" \| "default" \| "line"` | `"default"` | Tipo do Figma. `default` equivale a `segmented` e `line` a `underline` (nomes antigos, continuam valendo) |
 | `size` | `"md" \| "sm"` | `"md"` | MD: 40px de altura, padding 16px, `label/md`. SM: 32px, padding 12px, `label/sm` |
-| `tone` | `"brand" \| "neutral"` | `"brand"` | Brand: aba ativa em Cyan (`selection-*`). Neutral: preto/branco |
+| `tone` | `"brand" \| "neutral"` | `"brand"` | Brand: aba ativa no acento (`selection-*`). Neutral: neutro invertido |
 | `surface` | `"solid" \| "glass"` | `"solid"` | Glass vale para `pill` e `segmented`, só sobre imagem ou aurora |
 
 ### TabsTrigger

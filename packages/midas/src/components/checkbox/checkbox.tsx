@@ -24,9 +24,9 @@ export const checkboxVariants = cva(
       },
       tone: {
         brand:
-          "data-[state=checked]:border-transparent data-[state=checked]:bg-selection-fill data-[state=checked]:text-selection-on-fill data-[state=checked]:hover:bg-action-accent-bg-hover data-[state=indeterminate]:border-transparent data-[state=indeterminate]:bg-selection-fill data-[state=indeterminate]:text-selection-on-fill data-[state=indeterminate]:hover:bg-action-accent-bg-hover",
+          "data-[state=checked]:border-transparent data-[state=checked]:bg-selection-fill data-[state=checked]:text-selection-on-fill data-[state=checked]:hover:bg-selection-fill/90 data-[state=indeterminate]:border-transparent data-[state=indeterminate]:bg-selection-fill data-[state=indeterminate]:text-selection-on-fill data-[state=indeterminate]:hover:bg-selection-fill/90",
         neutral:
-          "data-[state=checked]:border-transparent data-[state=checked]:bg-action-primary-bg data-[state=checked]:text-action-primary-content data-[state=checked]:hover:bg-action-primary-bg-hover data-[state=indeterminate]:border-transparent data-[state=indeterminate]:bg-action-primary-bg data-[state=indeterminate]:text-action-primary-content data-[state=indeterminate]:hover:bg-action-primary-bg-hover",
+          "data-[state=checked]:border-transparent data-[state=checked]:bg-action-neutral-bg data-[state=checked]:text-action-neutral-content data-[state=checked]:hover:bg-action-neutral-bg-hover data-[state=indeterminate]:border-transparent data-[state=indeterminate]:bg-action-neutral-bg data-[state=indeterminate]:text-action-neutral-content data-[state=indeterminate]:hover:bg-action-neutral-bg-hover",
       },
     },
     defaultVariants: {
@@ -61,11 +61,11 @@ export const Checkbox = React.forwardRef<
     >
       <CheckboxPrimitive.Indicator className="flex items-center justify-center">
         <IconCheck
-          stroke={3}
+          stroke={2}
           className={cn(iconSize, "group-data-[state=indeterminate]/checkbox:hidden")}
         />
         <IconMinus
-          stroke={3}
+          stroke={2}
           className={cn(iconSize, "hidden group-data-[state=indeterminate]/checkbox:block")}
         />
       </CheckboxPrimitive.Indicator>

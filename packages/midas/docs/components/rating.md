@@ -53,7 +53,7 @@ Limitação: o Figma usa tokens `rating/fill|stroke|empty`, que ainda não exist
 
 ## Acessibilidade
 
-Entrada = `radiogroup`, cada item com `aria-label` ("4 de 5 estrelas — Muito bom"); setas mudam o valor; `RatingSummary` tem `role="img"` com o texto ("Avaliação 4,8 de 5, 1.284 avaliações"). Emoji nunca sozinho: sempre com rótulo. No mobile, alvo ≥ 44px (Boxed ou LG).
+Entrada = `radiogroup`, cada item com `aria-label` ("4 de 5 estrelas: Muito bom"); setas mudam o valor; `RatingSummary` tem `role="img"` com o texto ("Avaliação 4,8 de 5, 1.284 avaliações"). Emoji nunca sozinho: sempre com rótulo. No mobile, alvo ≥ 44px (Boxed ou LG).
 
 ## Não faça
 

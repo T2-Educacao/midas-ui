@@ -4,7 +4,7 @@ import { Tag } from "@t2-educacao/midas";
 import { useState } from "react";
 
 export default function TagRemovivel() {
-  const [tags, setTags] = useState(["CPA-20", "CEA", "Renda fixa"]);
+  const [tags, setTags] = useState(["C-Pro R", "C-Pro I", "Renda fixa"]);
 
   return (
     <div className="flex flex-wrap gap-2">

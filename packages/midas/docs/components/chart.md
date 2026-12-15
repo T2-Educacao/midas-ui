@@ -42,7 +42,7 @@ O Midas **não** instala nem importa `recharts`. O consumidor instala a bibliote
 | Prop | Tipo | Padrão | Descrição |
 |---|---|---|---|
 | `config` | `Record<string, { label?, icon?, color? }>` | obrigatório | Séries. A chave vira `--color-<chave>`. Sem `color`, usa a paleta |
-| `palette` | `"brand" \| "neutral" \| "multi"` | `"brand"` | Brand: tons do Cyan; Neutral: tons de cinza; Multi: `chart-1..8` |
+| `palette` | `"brand" \| "neutral" \| "multi"` | `"brand"` | Brand: tons do acento da marca; Neutral: tons de cinza; Multi: `chart-1..8` |
 | `size` | `"default" \| "wide" \| "fluid"` | `"default"` | Largura máxima: 400px, 800px (cards horizontais) ou sem limite |
 | `aspectRatio` | `string` | `"16 / 9"` | `aspect-ratio` CSS |
 | `className`, `...props` | | | Repassados à `div` (`role="figure"`; passe `aria-label`) |
@@ -111,12 +111,12 @@ export function EstudoPorMes({ data }) {
 - O contêiner é `role="figure"`: dê `aria-label` descrevendo o gráfico.
 - A cor nunca é a única informação: use legenda, rótulos e ofereça a tabela de dados.
 - `ScoreBubbles` é uma lista (`ol`); cada bolha tem `aria-label` com módulo e nota.
-- Tokens validados para daltonismo nos temas Light, Dark e Dark Blue.
+- Séries do Design System T2 2027 (`#00A6F4`, `#8E51FF`, `#00BC7D`, `#FE9A00`) nos temas Escuro e Claro.
 
 ## Não faça
 
 - Não importe `recharts` dentro do Midas nem espere que o pacote o instale.
-- Não use cores fixas (`#00b8db`): use `var(--color-<chave>)` ou `chart-1..8`.
+- Não use cores fixas (`#00a6f4`): use `var(--color-<chave>)` ou `chart-1..8`.
 - Não use degradê em mais de 1 gráfico por tela (Bar Gradient, Line Gradient e similares são destaque).
 
 ## Limitações

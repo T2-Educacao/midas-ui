@@ -5,7 +5,7 @@ export default function SpinnerBasico() {
     <>
       <Spinner />
       <Spinner className="size-6" />
-      <Spinner className="size-8 text-primary" />
+      <Spinner className="size-8 text-brand-content" />
     </>
   );
 }

@@ -31,7 +31,7 @@ export const choiceChipVariants = cva(
         brand:
           "focus-visible:focus-ring data-[state=checked]:border-selection-border data-[state=checked]:bg-selection-bg data-[state=checked]:text-selection-content",
         neutral:
-          "focus-visible:focus-ring-neutral data-[state=checked]:border-border-strong data-[state=checked]:bg-action-primary-bg data-[state=checked]:text-action-primary-content",
+          "focus-visible:focus-ring-neutral data-[state=checked]:border-border-strong data-[state=checked]:bg-action-neutral-bg data-[state=checked]:text-action-neutral-content",
       },
     },
     defaultVariants: {
@@ -196,7 +196,7 @@ export const ChoiceChip = React.forwardRef<HTMLButtonElement, ChoiceChipProps>(
         {icon}
         <IconCheck
           aria-hidden="true"
-          stroke={2.5}
+          stroke={2}
           className="hidden group-data-[state=checked]/choice-chip:block"
         />
         {children}

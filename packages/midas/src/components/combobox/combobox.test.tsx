@@ -6,8 +6,8 @@ import { Combobox, type ComboboxOption } from "./combobox";
 
 const certificacoes: ComboboxOption[] = [
   { value: "cpa", label: "CPA" },
-  { value: "cpro-r", label: "CPRO-R" },
-  { value: "cpro-i", label: "CPRO-I" },
+  { value: "cpro-r", label: "C-Pro R" },
+  { value: "cpro-i", label: "C-Pro I" },
   { value: "cfp", label: "CFP®", disabled: true },
 ];
 
@@ -17,8 +17,8 @@ describe("Combobox", () => {
     const input = screen.getByRole("combobox", { name: "Certificação" });
     await userEvent.click(input);
     expect(screen.getAllByRole("option")).toHaveLength(4);
-    await userEvent.type(input, "cpro");
-    expect(screen.getAllByRole("option").map((o) => o.textContent)).toEqual(["CPRO-R", "CPRO-I"]);
+    await userEvent.type(input, "c-pro");
+    expect(screen.getAllByRole("option").map((o) => o.textContent)).toEqual(["C-Pro R", "C-Pro I"]);
   });
 
   it("seleciona com o mouse, mostra o rótulo e fecha", async () => {
@@ -28,9 +28,9 @@ describe("Combobox", () => {
     );
     const input = screen.getByRole("combobox");
     await userEvent.click(input);
-    await userEvent.click(screen.getByRole("option", { name: "CPRO-I" }));
+    await userEvent.click(screen.getByRole("option", { name: "C-Pro I" }));
     expect(onValueChange).toHaveBeenCalledWith("cpro-i");
-    expect(input).toHaveValue("CPRO-I");
+    expect(input).toHaveValue("C-Pro I");
     expect(screen.queryByRole("option")).toBeNull();
   });
 
@@ -63,7 +63,7 @@ describe("Combobox", () => {
     );
     expect(screen.getByText("CPA").closest("[data-slot=combobox-chip]")).not.toBeNull();
     await userEvent.click(screen.getByRole("combobox"));
-    await userEvent.click(screen.getByRole("option", { name: "CPRO-R" }));
+    await userEvent.click(screen.getByRole("option", { name: "C-Pro R" }));
     expect(onValueChange).toHaveBeenLastCalledWith(["cpa", "cpro-r"]);
     await userEvent.click(screen.getByRole("button", { name: "Remover CPA" }));
     expect(onValueChange).toHaveBeenLastCalledWith(["cpro-r"]);

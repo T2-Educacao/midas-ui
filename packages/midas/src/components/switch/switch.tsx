@@ -23,9 +23,9 @@ export const switchVariants = cva(
       },
       tone: {
         brand:
-          "data-[state=checked]:bg-selection-fill data-[state=checked]:hover:bg-action-accent-bg-hover",
+          "data-[state=checked]:bg-selection-fill data-[state=checked]:hover:bg-selection-fill/90",
         neutral:
-          "data-[state=checked]:bg-action-primary-bg data-[state=checked]:hover:bg-action-primary-bg-hover",
+          "data-[state=checked]:bg-action-neutral-bg data-[state=checked]:hover:bg-action-neutral-bg-hover",
       },
     },
     defaultVariants: {

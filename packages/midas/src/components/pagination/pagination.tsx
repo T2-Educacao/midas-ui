@@ -61,7 +61,7 @@ export const paginationLinkVariants = cva(
     "group-data-[size=sm]/pagination:h-control-sm group-data-[size=sm]/pagination:text-mono-sm",
     "aria-[current=page]:text-selection-content",
     "group-data-[tone=brand]/pagination:aria-[current=page]:border-selection-border group-data-[tone=brand]/pagination:aria-[current=page]:bg-selection-bg",
-    "group-data-[tone=neutral]/pagination:aria-[current=page]:bg-action-primary-bg group-data-[tone=neutral]/pagination:aria-[current=page]:text-action-primary-content",
+    "group-data-[tone=neutral]/pagination:aria-[current=page]:bg-action-neutral-bg group-data-[tone=neutral]/pagination:aria-[current=page]:text-action-neutral-content",
   ],
   {
     variants: {

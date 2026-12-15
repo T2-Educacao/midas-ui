@@ -4,9 +4,8 @@ import { useTheme } from "fumadocs-ui/provider/base";
 import { useEffect, useState } from "react";
 
 const themes = [
-  { value: "light", label: "Light" },
-  { value: "dark", label: "Dark" },
-  { value: "dark-blue", label: "Dark Blue" },
+  { value: "dark", label: "Escuro" },
+  { value: "light", label: "Claro" },
 ];
 
 export function ThemeSelector() {
@@ -14,6 +13,10 @@ export function ThemeSelector() {
   const [mounted, setMounted] = useState(false);
 
   useEffect(() => setMounted(true), []);
+
+  useEffect(() => {
+    if (theme && !themes.some(({ value }) => value === theme)) setTheme("dark");
+  }, [theme, setTheme]);
 
   return (
     <div

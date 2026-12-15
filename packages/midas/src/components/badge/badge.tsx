@@ -101,7 +101,7 @@ export const badgeVariants = cva(
       {
         type: ["count", "dot"],
         tone: "inverse",
-        className: "bg-action-primary-bg text-action-primary-content",
+        className: "bg-action-neutral-bg text-action-neutral-content",
       },
       {
         type: ["count", "dot"],

@@ -28,7 +28,7 @@ describe("SocialButton", () => {
       </div>,
     );
     const [inverse, filled, glass] = screen.getAllByRole("button");
-    expect(inverse).toHaveClass("bg-action-primary-bg", "h-control-xl", "rounded-pill");
+    expect(inverse).toHaveClass("bg-action-neutral-bg", "h-control-xl", "rounded-pill");
     expect(filled).toHaveClass("bg-surface-muted");
     expect(glass).toHaveClass("bg-material-glass-surface");
   });

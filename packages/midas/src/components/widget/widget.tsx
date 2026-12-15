@@ -32,11 +32,11 @@ export const widgetVariants = cva(
       },
       palette: {
         neutral: "[--widget-accent:var(--midas-content-primary)]",
-        cyan: "[--widget-accent:var(--midas-chart-1)]",
-        violet: "[--widget-accent:var(--midas-chart-3)]",
-        amber: "[--widget-accent:var(--midas-chart-5)]",
-        emerald: "[--widget-accent:var(--midas-chart-4)]",
-        rose: "[--widget-accent:var(--midas-chart-6)]",
+        cyan: "[--widget-accent:var(--midas-brand-content)]",
+        violet: "[--widget-accent:var(--midas-chart-2)]",
+        amber: "[--widget-accent:var(--midas-chart-4)]",
+        emerald: "[--widget-accent:var(--midas-chart-3)]",
+        rose: "[--widget-accent:var(--midas-status-danger-fill)]",
       },
     },
     defaultVariants: { size: "m", surface: "solid", palette: "neutral" },
@@ -378,7 +378,7 @@ export interface WidgetFilterProps
 
 const filterSelected = {
   brand: "bg-action-accent-bg text-action-accent-content",
-  neutral: "bg-action-primary-bg text-action-primary-content",
+  neutral: "bg-action-neutral-bg text-action-neutral-content",
 } as const;
 
 export const WidgetFilter = React.forwardRef<HTMLDivElement, WidgetFilterProps>(

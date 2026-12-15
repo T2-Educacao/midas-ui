@@ -20,7 +20,7 @@ export function Logo() {
         className="hidden h-5 w-auto dark:block"
       />
       <span className="h-4 w-px bg-border" aria-hidden />
-      <span className="font-semibold tracking-tight">Midas</span>
+      <span className="text-label-lg font-semibold">Midas</span>
     </span>
   );
 }

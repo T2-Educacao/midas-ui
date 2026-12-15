@@ -12,8 +12,8 @@ import { Combobox, type ComboboxOption } from "@t2-educacao/midas";
 ```tsx
 const certificacoes: ComboboxOption[] = [
   { value: "cpa", label: "CPA" },
-  { value: "cpro-r", label: "CPRO-R" },
-  { value: "cpro-i", label: "CPRO-I" },
+  { value: "cpro-r", label: "C-Pro R" },
+  { value: "cpro-i", label: "C-Pro I" },
   { value: "cfp", label: "CFP®" },
 ];
 

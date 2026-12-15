@@ -16,9 +16,9 @@ export const buttonVariants = cva(
     variants: {
       variant: {
         default:
-          "bg-action-primary-bg text-action-primary-content hover:bg-action-primary-bg-hover active:bg-action-primary-bg-pressed",
+          "border-action-primary-border bg-action-primary-bg text-action-primary-content hover:bg-action-primary-bg-hover hover:text-action-primary-content-hover active:bg-action-primary-bg-pressed active:text-action-primary-content-hover aria-expanded:bg-action-primary-bg-hover aria-expanded:text-action-primary-content-hover",
         primary:
-          "bg-action-primary-bg text-action-primary-content hover:bg-action-primary-bg-hover active:bg-action-primary-bg-pressed",
+          "border-action-primary-border bg-action-primary-bg text-action-primary-content hover:bg-action-primary-bg-hover hover:text-action-primary-content-hover active:bg-action-primary-bg-pressed active:text-action-primary-content-hover aria-expanded:bg-action-primary-bg-hover aria-expanded:text-action-primary-content-hover",
         accent:
           "bg-action-accent-bg text-action-accent-content hover:bg-action-accent-bg-hover active:bg-action-accent-bg-pressed",
         secondary:
@@ -47,7 +47,7 @@ export const buttonVariants = cva(
         "gradient-accent":
           "material-sheen bg-linear-to-b from-action-accent-gradient-top to-action-accent-gradient-bottom text-action-accent-content hover:bg-none hover:bg-action-accent-bg-hover active:bg-action-accent-bg-pressed",
         "gradient-neutral":
-          "material-sheen bg-linear-to-b from-action-primary-gradient-top to-action-primary-gradient-bottom text-action-primary-content hover:bg-none hover:bg-action-primary-bg-hover active:bg-action-primary-bg-pressed",
+          "material-sheen border-border-subtle bg-linear-to-b from-action-primary-gradient-top to-action-primary-gradient-bottom text-content-primary hover:bg-none hover:bg-state-hover active:bg-state-pressed",
       },
       size: {
         xs: "h-control-xs gap-1 px-2 text-label-sm [&_svg:not([class*='size-'])]:size-icon-sm",
@@ -77,14 +77,7 @@ export const buttonVariants = cva(
       },
     },
     compoundVariants: [
-      { rounded: false, size: ["xs", "sm", "icon-xs", "icon-sm"], className: "rounded-xs" },
-      {
-        rounded: false,
-        size: ["default", "md", "lg", "icon", "icon-md", "icon-lg"],
-        className: "rounded-control",
-      },
-      { rounded: false, size: ["xl", "icon-xl"], className: "rounded-md" },
-      { rounded: false, size: ["2xl", "icon-2xl"], className: "rounded-lg" },
+      { rounded: false, className: "rounded-control" },
       {
         filled: true,
         variant: "success",

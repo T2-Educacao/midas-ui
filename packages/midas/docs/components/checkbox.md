@@ -25,7 +25,7 @@ Aceita as props do [Checkbox do Radix](https://www.radix-ui.com/primitives/docs/
 | `checked` / `defaultChecked` | `boolean \| "indeterminate"` | Estado controlado / inicial |
 | `onCheckedChange` | `(checked) => void` | Chamado ao mudar |
 | `size` | `"sm" \| "md" \| "lg"` | 16, 20 (padrão) ou 24px; raios 4, 4 e 6 |
-| `tone` | `"brand" \| "neutral"` | Marcado em Cyan (`selection-fill`) ou preto no claro e branco nos escuros (`action-primary-bg`) |
+| `tone` | `"brand" \| "neutral"` | Marcado no acento (`selection-fill`) ou grafite no claro e claro no escuro (`action-neutral-bg`) |
 | `aria-invalid` | `boolean` | Estado de erro (`status-danger-fill`); mostre a mensagem ligada por `aria-describedby` |
 | `disabled` | `boolean` | Desabilita (`opacity-disabled`) |
 | `required` / `name` / `value` | | Para formulários |

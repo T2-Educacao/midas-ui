@@ -20,7 +20,14 @@ export default function Layout({ children }: LayoutProps<"/">) {
       suppressHydrationWarning
     >
       <body className="flex min-h-screen flex-col bg-background text-foreground">
-        <RootProvider theme={{ attribute: "data-theme", themes: ["light", "dark", "dark-blue"] }}>
+        <RootProvider
+          theme={{
+            attribute: "data-theme",
+            themes: ["dark", "light"],
+            defaultTheme: "dark",
+            enableSystem: false,
+          }}
+        >
           {children}
         </RootProvider>
         <Toaster />

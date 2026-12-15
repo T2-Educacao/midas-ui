@@ -1,5 +1,28 @@
 # @t2-educacao/midas
 
+## 0.6.0
+
+### Minor Changes
+
+- Design System T2 2027 em todos os tokens, componentes e docs.
+  
+  **Quebras visuais (0.x, por isso minor):**
+  
+  - O tema escuro passa a ser o padrão: a página sem tema declarado fica grafite (`#141517`), com texto `#F2F4F6` e acento `#A9D5E8`. Para o claro, use `data-theme="light"` ou a classe `.light` no `<html>`.
+  - O tema Dark Blue deixa de existir. `data-theme="dark-blue"` continua aceito e mostra o escuro.
+  - O botão `primary` (e `default`) passa a ser contornado: borda `#A9D5E8`, fundo transparente e texto `#D7E1E7`; no hover o fundo vira `#A9D5E8` e o texto `#081B26`. No claro o contorno é `#007595`. `accent` é o destaque cheio (`#A9D5E8` com texto `#17232C`) e `destructive` é `#DC2626`.
+  - Todos os botões usam raio 6 (`rounded-control`), em qualquer tamanho.
+  - Cores novas em todos os 98 tokens semânticos: neutros do site t2.com.br, acento `#A9D5E8`, ciano escuro `#007595` para texto, link e foco no claro, avisos (`#008236`, `#E17100`, `#DC2626`, `#155DFC`) e séries de gráfico (`#00A6F4`, `#8E51FF`, `#00BC7D`, `#FE9A00`, mais as cores de apoio `#36EFC7` e `#FEE575`).
+  - Ícones dos componentes com traço 2 em todos os casos.
+  
+  **Novo:**
+  
+  - Tokens `action-primary-border` e `action-primary-content-hover` para o primário contornado.
+  - Tokens `action-neutral-bg`, `action-neutral-bg-hover`, `action-neutral-bg-pressed` e `action-neutral-content` para fundo neutro cheio (grafite no claro, claro no escuro). Tooltip, toast, tag e badge inversos, aba ativa sólida e o tom `neutral` de checkbox, radio, switch, slider, calendário e paginação passaram a usá-los. Se você usava `bg-action-primary-bg` como fundo cheio, troque por `bg-action-neutral-bg`.
+  - Classe `.light` como alternativa a `data-theme="light"`.
+  
+  Detalhes e pendências em `docs/decisoes/0004-design-system-t2-2027.md`.
+
 ## 0.5.1
 
 ### Patch Changes

@@ -9,7 +9,7 @@ import { SocialButton, SocialLogo } from "@t2-educacao/midas";
 
 ## Quando usar
 
-Em telas de login e cadastro, para entrar com um provedor externo. É sempre neutro (nunca Cyan). Em mobile, empilhe em largura total com `size="lg"`.
+Em telas de login e cadastro, para entrar com um provedor externo. É sempre neutro (nunca no acento). Em mobile, empilhe em largura total com `size="lg"`.
 
 ## Uso
 

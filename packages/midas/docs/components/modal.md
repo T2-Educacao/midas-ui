@@ -33,7 +33,7 @@ Interromper o fluxo para uma decisão ou aviso importante. Sempre separado do fu
 | `description` | `ReactNode` | | Texto de apoio |
 | `primaryAction` / `secondaryAction` | `ModalAction` | | `{ label, onClick, icon, disabled, keepOpen }`. Por padrão a ação fecha o modal |
 | `appearance` | `"solid" \| "glass"` | `"solid"` | Style |
-| `tone` | `"brand" \| "neutral"` | `"brand"` | Brand: botão principal `accent`. Neutral: `default` (preto/branco) |
+| `tone` | `"brand" \| "neutral"` | `"brand"` | Brand: botão principal `accent`. Neutral: `default` (neutro invertido) |
 | `children` | | | Conteúdo extra entre texto e ações |
 | `size`, `device` | | | Repassados ao [Dialog](./dialog.md) |
 

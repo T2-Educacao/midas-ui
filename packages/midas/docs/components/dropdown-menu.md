@@ -43,7 +43,7 @@ Navegação principal; escolha de valor em formulário ([Select](./select.md)); 
 | Prop | Tipo | Padrão | Descrição |
 |---|---|---|---|
 | `appearance` | `"solid" \| "glass"` | `"solid"` | Style |
-| `tone` | `"brand" \| "neutral"` | `"brand"` | Cor do check de seleção: cyan ou preto/branco |
+| `tone` | `"brand" \| "neutral"` | `"brand"` | Cor do check de seleção: acento ou neutro invertido |
 | `align`, `sideOffset` | | `"start"`, `6` | Posição |
 
 ### DropdownMenuItem

@@ -80,7 +80,7 @@ export const socialButtonVariants = cva(
           "border-border-default bg-surface-default shadow-elevation-control hover:bg-state-hover active:bg-state-pressed",
         filled: "bg-surface-muted hover:bg-state-hover active:bg-state-pressed",
         inverse:
-          "bg-action-primary-bg text-action-primary-content hover:bg-action-primary-bg-hover active:bg-action-primary-bg-pressed",
+          "bg-action-neutral-bg text-action-neutral-content hover:bg-action-neutral-bg-hover active:bg-action-neutral-bg-pressed",
         glass:
           "border-material-glass-border bg-material-glass-surface shadow-elevation-card backdrop-blur-midas-md hover:bg-surface-default",
       },

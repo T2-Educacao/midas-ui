@@ -7,10 +7,10 @@ import { Banner, BannerAction } from "./banner";
 
 describe("Banner", () => {
   it("renderiza título e mensagem em role status por padrão", () => {
-    render(<Banner title="Nova trilha CEA disponível.">Comece pelo módulo 1.</Banner>);
+    render(<Banner title="Nova trilha C-Pro I disponível.">Comece pelo módulo 1.</Banner>);
     const banner = screen.getByRole("status");
     expect(banner).toHaveAttribute("data-slot", "banner");
-    expect(screen.getByText("Nova trilha CEA disponível.")).toHaveAttribute(
+    expect(screen.getByText("Nova trilha C-Pro I disponível.")).toHaveAttribute(
       "data-slot",
       "banner-title",
     );
@@ -42,8 +42,8 @@ describe("Banner", () => {
   it("inverse usa as cores de ação primária", () => {
     render(<Banner appearance="inverse" title="Escuro" data-testid="b" />);
     expect(screen.getByTestId("b")).toHaveClass(
-      "bg-action-primary-bg",
-      "text-action-primary-content",
+      "bg-action-neutral-bg",
+      "text-action-neutral-content",
     );
   });
 

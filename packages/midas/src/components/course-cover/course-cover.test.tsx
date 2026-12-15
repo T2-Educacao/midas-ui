@@ -11,8 +11,8 @@ describe("CourseCover", () => {
       <CourseCover
         ref={ref}
         src="/capa.jpg"
-        alt="Capa do CPA-20"
-        title="Preparatório CPA-20"
+        alt="Capa do C-Pro R"
+        title="Preparatório C-Pro R"
         eyebrow="CURSO"
         progress={40}
         ratio="4:3"
@@ -23,7 +23,7 @@ describe("CourseCover", () => {
     expect(cover?.className).toContain("extra");
     expect(cover?.className).toContain("aspect-[4/3]");
     expect(ref.current).toBe(cover);
-    expect(screen.getByRole("img", { name: "Capa do CPA-20" })).toBeInTheDocument();
+    expect(screen.getByRole("img", { name: "Capa do C-Pro R" })).toBeInTheDocument();
     expect(screen.getByRole("progressbar")).toHaveAttribute("aria-valuenow", "40");
     await expectNoA11yViolations(container);
   });

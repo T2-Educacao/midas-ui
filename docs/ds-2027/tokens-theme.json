@@ -1,0 +1,1178 @@
+[
+  {
+    "token": "surface/canvas",
+    "modes": {
+      "Light": {
+        "hex": "#F2F4F6"
+      },
+      "Dark": {
+        "hex": "#141517"
+      }
+    },
+    "description": "Fundo da página/aplicação. Camada mais baixa."
+  },
+  {
+    "token": "surface/default",
+    "modes": {
+      "Light": {
+        "hex": "#FFFFFF"
+      },
+      "Dark": {
+        "hex": "#1E2125"
+      }
+    },
+    "description": "Superfície padrão de containers (cards, painéis) sobre o canvas."
+  },
+  {
+    "token": "surface/muted",
+    "modes": {
+      "Light": {
+        "hex": "#D7E1E7"
+      },
+      "Dark": {
+        "hex": "#24282D"
+      }
+    },
+    "description": "Superfície discreta para áreas secundárias, trilhos, fundos de seção e itens desabilitados não interativos."
+  },
+  {
+    "token": "overlay/border",
+    "modes": {
+      "Light": {
+        "hex": "#D7E1E7"
+      },
+      "Dark": {
+        "hex": "#383E46"
+      }
+    },
+    "description": "Borda de elementos sobrepostos (overlay/surface)."
+  },
+  {
+    "token": "overlay/hover",
+    "modes": {
+      "Light": {
+        "hex": "#F2F4F6"
+      },
+      "Dark": {
+        "hex": "#24282D"
+      }
+    },
+    "description": "Hover de itens dentro de overlays (ex.: item de menu)."
+  },
+  {
+    "token": "overlay/surface",
+    "modes": {
+      "Light": {
+        "hex": "#FFFFFF"
+      },
+      "Dark": {
+        "hex": "#1E2125"
+      }
+    },
+    "description": "Fundo de tudo que flutua acima da página: dropdown, popover, combobox, date picker, tooltip, menus. Sempre um nível acima de surface."
+  },
+  {
+    "token": "content/disabled",
+    "modes": {
+      "Light": {
+        "hex": "#52636F"
+      },
+      "Dark": {
+        "hex": "#52636F"
+      }
+    },
+    "description": "Texto e ícones de elementos desabilitados (isento de contraste WCAG, nunca como único sinal)."
+  },
+  {
+    "token": "content/inverse",
+    "modes": {
+      "Light": {
+        "hex": "#F2F4F6"
+      },
+      "Dark": {
+        "hex": "#141517"
+      }
+    },
+    "description": "Texto sobre superfícies de cor invertida (ex.: sobre action/primary/bg quando não usar action/primary/content)."
+  },
+  {
+    "token": "content/link",
+    "modes": {
+      "Light": {
+        "hex": "#007595"
+      },
+      "Dark": {
+        "hex": "#A9D5E8"
+      }
+    },
+    "description": "Links de texto. Família Cyan."
+  },
+  {
+    "token": "content/primary",
+    "modes": {
+      "Light": {
+        "hex": "#141517"
+      },
+      "Dark": {
+        "hex": "#F2F4F6"
+      }
+    },
+    "description": "Texto e ícones principais. Uso padrão para conteúdo."
+  },
+  {
+    "token": "content/secondary",
+    "modes": {
+      "Light": {
+        "hex": "#383E46"
+      },
+      "Dark": {
+        "hex": "#C2C8CE"
+      }
+    },
+    "description": "Texto e ícones de apoio: descrições, metadados, placeholders. Contraste ≥ 4,5:1 em todas as superfícies."
+  },
+  {
+    "token": "border/default",
+    "modes": {
+      "Light": {
+        "hex": "#52636F"
+      },
+      "Dark": {
+        "hex": "#52636F"
+      }
+    },
+    "description": "Limite de controles interativos: inputs, selects, checkbox, radio, switch desligado. Contraste ≥ 3:1 (WCAG 1.4.11)."
+  },
+  {
+    "token": "border/strong",
+    "modes": {
+      "Light": {
+        "hex": "#383E46"
+      },
+      "Dark": {
+        "hex": "#C2C8CE"
+      }
+    },
+    "description": "Borda em hover de controles e ênfase."
+  },
+  {
+    "token": "border/subtle",
+    "modes": {
+      "Light": {
+        "hex": "#D7E1E7"
+      },
+      "Dark": {
+        "hex": "#383E46"
+      }
+    },
+    "description": "Divisores e contornos decorativos (cards, separadores). Não usar como limite de controle."
+  },
+  {
+    "token": "field/bg",
+    "modes": {
+      "Light": {
+        "hex": "#FFFFFF"
+      },
+      "Dark": {
+        "hex": "#191C1F"
+      }
+    },
+    "description": "Fundo de campos (input, select, textarea, date picker)."
+  },
+  {
+    "token": "field/bg-hover",
+    "modes": {
+      "Light": {
+        "hex": "#F2F4F6"
+      },
+      "Dark": {
+        "hex": "#24282D"
+      }
+    },
+    "description": "Fundo de campos em hover."
+  },
+  {
+    "token": "action/accent/bg",
+    "modes": {
+      "Light": {
+        "hex": "#A9D5E8"
+      },
+      "Dark": {
+        "hex": "#A9D5E8"
+      }
+    },
+    "description": "Fundo da ação de destaque (Cyan). Contraste com action/accent/content ≥ 5:1."
+  },
+  {
+    "token": "action/accent/bg-hover",
+    "modes": {
+      "Light": {
+        "hex": "#D4EFFA"
+      },
+      "Dark": {
+        "hex": "#D4EFFA"
+      }
+    },
+    "description": "Hover da ação de destaque."
+  },
+  {
+    "token": "action/accent/bg-pressed",
+    "modes": {
+      "Light": {
+        "hex": "#D7E1E7"
+      },
+      "Dark": {
+        "hex": "#D7E1E7"
+      }
+    },
+    "description": "Pressed da ação de destaque e fim do degradê accent."
+  },
+  {
+    "token": "action/accent/content",
+    "modes": {
+      "Light": {
+        "hex": "#17232C"
+      },
+      "Dark": {
+        "hex": "#17232C"
+      }
+    },
+    "description": "Texto/ícone sobre action/accent/bg."
+  },
+  {
+    "token": "action/accent/gradient-bottom",
+    "modes": {
+      "Light": {
+        "hex": "#A9D5E8"
+      },
+      "Dark": {
+        "hex": "#A9D5E8"
+      }
+    },
+    "description": "Base do degradê accent."
+  },
+  {
+    "token": "action/accent/gradient-top",
+    "modes": {
+      "Light": {
+        "hex": "#D4EFFA"
+      },
+      "Dark": {
+        "hex": "#D4EFFA"
+      }
+    },
+    "description": "Topo do degradê accent (transição curta, mesma cor)."
+  },
+  {
+    "token": "action/destructive/bg",
+    "modes": {
+      "Light": {
+        "hex": "#DC2626"
+      },
+      "Dark": {
+        "hex": "#DC2626"
+      }
+    },
+    "description": "Fundo de ações destrutivas (excluir, remover)."
+  },
+  {
+    "token": "action/destructive/bg-hover",
+    "modes": {
+      "Light": {
+        "hex": "#C10007"
+      },
+      "Dark": {
+        "hex": "#C10007"
+      }
+    },
+    "description": "Hover de ação destrutiva."
+  },
+  {
+    "token": "action/destructive/bg-pressed",
+    "modes": {
+      "Light": {
+        "hex": "#9F0712"
+      },
+      "Dark": {
+        "hex": "#9F0712"
+      }
+    },
+    "description": "Pressed de ação destrutiva."
+  },
+  {
+    "token": "action/destructive/content",
+    "modes": {
+      "Light": {
+        "hex": "#FFFFFF"
+      },
+      "Dark": {
+        "hex": "#FFFFFF"
+      }
+    },
+    "description": "Texto/ícone sobre action/destructive/bg."
+  },
+  {
+    "token": "action/primary/bg",
+    "modes": {
+      "Light": {
+        "hex": "transparent"
+      },
+      "Dark": {
+        "hex": "transparent"
+      }
+    },
+    "description": "Fundo da ação principal (botão primário)."
+  },
+  {
+    "token": "action/primary/bg-hover",
+    "modes": {
+      "Light": {
+        "hex": "#A9D5E8"
+      },
+      "Dark": {
+        "hex": "#A9D5E8"
+      }
+    },
+    "description": "Hover da ação principal."
+  },
+  {
+    "token": "action/primary/bg-pressed",
+    "modes": {
+      "Light": {
+        "hex": "#D4EFFA"
+      },
+      "Dark": {
+        "hex": "#D4EFFA"
+      }
+    },
+    "description": "Pressed da ação principal."
+  },
+  {
+    "token": "action/primary/border",
+    "modes": {
+      "Light": {
+        "hex": "#007595"
+      },
+      "Dark": {
+        "hex": "#A9D5E8"
+      }
+    },
+    "description": "Borda do botão primário (contorno no acento)."
+  },
+  {
+    "token": "action/primary/content",
+    "modes": {
+      "Light": {
+        "hex": "#141517"
+      },
+      "Dark": {
+        "hex": "#D7E1E7"
+      }
+    },
+    "description": "Texto/ícone sobre action/primary/bg."
+  },
+  {
+    "token": "action/primary/content-hover",
+    "modes": {
+      "Light": {
+        "hex": "#081B26"
+      },
+      "Dark": {
+        "hex": "#081B26"
+      }
+    },
+    "description": "Texto do botão primário no hover, sobre o acento."
+  },
+  {
+    "token": "action/primary/gradient-bottom",
+    "modes": {
+      "Light": {
+        "hex": "#F2F4F6"
+      },
+      "Dark": {
+        "hex": "#1E2125"
+      }
+    },
+    "description": "Base do degradê neutro."
+  },
+  {
+    "token": "action/primary/gradient-top",
+    "modes": {
+      "Light": {
+        "hex": "#FFFFFF"
+      },
+      "Dark": {
+        "hex": "#28333B"
+      }
+    },
+    "description": "Topo do degradê neutro (preto suave no claro, branco no escuro)."
+  },
+  {
+    "token": "action/neutral/bg",
+    "modes": {
+      "Light": {
+        "hex": "#141517"
+      },
+      "Dark": {
+        "hex": "#F2F4F6"
+      }
+    },
+    "description": "Fundo sólido neutro e invertido (grafite no claro, claro no escuro): tooltip, tag e badge inversos, aba ativa sólida."
+  },
+  {
+    "token": "action/neutral/bg-hover",
+    "modes": {
+      "Light": {
+        "hex": "#1E2125"
+      },
+      "Dark": {
+        "hex": "#D7E1E7"
+      }
+    },
+    "description": "Hover do fundo neutro invertido."
+  },
+  {
+    "token": "action/neutral/bg-pressed",
+    "modes": {
+      "Light": {
+        "hex": "#383E46"
+      },
+      "Dark": {
+        "hex": "#C2C8CE"
+      }
+    },
+    "description": "Pressionado do fundo neutro invertido."
+  },
+  {
+    "token": "action/neutral/content",
+    "modes": {
+      "Light": {
+        "hex": "#F2F4F6"
+      },
+      "Dark": {
+        "hex": "#141517"
+      }
+    },
+    "description": "Texto e ícone sobre o fundo neutro invertido."
+  },
+  {
+    "token": "action/secondary/bg",
+    "modes": {
+      "Light": {
+        "hex": "#FFFFFF"
+      },
+      "Dark": {
+        "hex": "#1E2125"
+      }
+    },
+    "description": "Fundo da ação secundária: superfície clara e elevada (com action/secondary/border + elevation/control). Nunca #FFF puro."
+  },
+  {
+    "token": "action/secondary/bg-hover",
+    "modes": {
+      "Light": {
+        "hex": "#F2F4F6"
+      },
+      "Dark": {
+        "hex": "#24282D"
+      }
+    },
+    "description": "Hover da ação secundária."
+  },
+  {
+    "token": "action/secondary/bg-pressed",
+    "modes": {
+      "Light": {
+        "hex": "#D7E1E7"
+      },
+      "Dark": {
+        "hex": "#28333B"
+      }
+    },
+    "description": "Pressed da ação secundária."
+  },
+  {
+    "token": "action/secondary/border",
+    "modes": {
+      "Light": {
+        "hex": "#D7E1E7"
+      },
+      "Dark": {
+        "hex": "#383E46"
+      }
+    },
+    "description": "Borda da ação secundária (botão claro/elevado)."
+  },
+  {
+    "token": "action/secondary/content",
+    "modes": {
+      "Light": {
+        "hex": "#141517"
+      },
+      "Dark": {
+        "hex": "#F2F4F6"
+      }
+    },
+    "description": "Texto/ícone sobre action/secondary/bg."
+  },
+  {
+    "token": "state/hover",
+    "modes": {
+      "Light": {
+        "hex": "#D7E1E780"
+      },
+      "Dark": {
+        "hex": "#24282D"
+      }
+    },
+    "description": "Hover neutro global: ghost buttons, itens de lista, tabs, sidebar."
+  },
+  {
+    "token": "state/pressed",
+    "modes": {
+      "Light": {
+        "hex": "#D7E1E7"
+      },
+      "Dark": {
+        "hex": "#28333B"
+      }
+    },
+    "description": "Pressed/active neutro global."
+  },
+  {
+    "token": "selection/bg",
+    "modes": {
+      "Light": {
+        "hex": "#A9D5E833"
+      },
+      "Dark": {
+        "hex": "#28333B"
+      }
+    },
+    "description": "Fundo de itens selecionados (opções, chips, linhas, menu ativo). Família Cyan."
+  },
+  {
+    "token": "selection/border",
+    "modes": {
+      "Light": {
+        "hex": "#007595"
+      },
+      "Dark": {
+        "hex": "#A9D5E8"
+      }
+    },
+    "description": "Borda de itens selecionados. Contraste ≥ 3:1."
+  },
+  {
+    "token": "selection/content",
+    "modes": {
+      "Light": {
+        "hex": "#007595"
+      },
+      "Dark": {
+        "hex": "#A9D5E8"
+      }
+    },
+    "description": "Texto/ícone de itens selecionados sobre selection/bg."
+  },
+  {
+    "token": "selection/fill",
+    "modes": {
+      "Light": {
+        "hex": "#007595"
+      },
+      "Dark": {
+        "hex": "#A9D5E8"
+      }
+    },
+    "description": "Preenchimento sólido de seleção (dia selecionado, chip selecionado com ênfase)."
+  },
+  {
+    "token": "selection/on-fill",
+    "modes": {
+      "Light": {
+        "hex": "#FFFFFF"
+      },
+      "Dark": {
+        "hex": "#17232C"
+      }
+    },
+    "description": "Texto/ícone sobre selection/fill."
+  },
+  {
+    "token": "focus/halo",
+    "modes": {
+      "Light": {
+        "hex": "#A9D5E899"
+      },
+      "Dark": {
+        "hex": "#A9D5E84D"
+      }
+    },
+    "description": "Halo de foco suave (3px, Cyan translúcido) usado pelo effect style focus/ring."
+  },
+  {
+    "token": "focus/ring",
+    "modes": {
+      "Light": {
+        "hex": "#007595"
+      },
+      "Dark": {
+        "hex": "#A9D5E8"
+      }
+    },
+    "description": "Cor de foco (Cyan): borda de campos em foco e indicador. Contraste ≥ 3:1 nos 3 temas."
+  },
+  {
+    "token": "disabled/bg",
+    "modes": {
+      "Light": {
+        "hex": "#F2F4F6"
+      },
+      "Dark": {
+        "hex": "#24282D"
+      }
+    },
+    "description": "Fundo de controles desabilitados."
+  },
+  {
+    "token": "disabled/border",
+    "modes": {
+      "Light": {
+        "hex": "#D7E1E7"
+      },
+      "Dark": {
+        "hex": "#383E46"
+      }
+    },
+    "description": "Borda de controles desabilitados."
+  },
+  {
+    "token": "status/danger/border",
+    "modes": {
+      "Light": {
+        "hex": "#FFC9C9"
+      },
+      "Dark": {
+        "hex": "#9F0712"
+      }
+    },
+    "description": "Borda de containers de erro/perigo."
+  },
+  {
+    "token": "status/danger/content",
+    "modes": {
+      "Light": {
+        "hex": "#C10007"
+      },
+      "Dark": {
+        "hex": "#FF6467"
+      }
+    },
+    "description": "Texto/ícone de erro/perigo sobre surfaces e sobre status/danger/subtle (≥ 4,5:1)."
+  },
+  {
+    "token": "status/danger/fill",
+    "modes": {
+      "Light": {
+        "hex": "#DC2626"
+      },
+      "Dark": {
+        "hex": "#DC2626"
+      }
+    },
+    "description": "Preenchimento sólido de erro/perigo (badge solid, indicador). Não é cor de texto."
+  },
+  {
+    "token": "status/danger/on-fill",
+    "modes": {
+      "Light": {
+        "hex": "#FFFFFF"
+      },
+      "Dark": {
+        "hex": "#FFFFFF"
+      }
+    },
+    "description": "Texto/ícone sobre status/danger/fill."
+  },
+  {
+    "token": "status/danger/subtle",
+    "modes": {
+      "Light": {
+        "hex": "#FEF2F2"
+      },
+      "Dark": {
+        "hex": "#460809"
+      }
+    },
+    "description": "Fundo suave de mensagens de erro/perigo (alerts, badges subtle)."
+  },
+  {
+    "token": "status/info/border",
+    "modes": {
+      "Light": {
+        "hex": "#BEDBFF"
+      },
+      "Dark": {
+        "hex": "#193CB8"
+      }
+    },
+    "description": "Borda de containers de informação."
+  },
+  {
+    "token": "status/info/content",
+    "modes": {
+      "Light": {
+        "hex": "#1447E6"
+      },
+      "Dark": {
+        "hex": "#51A2FF"
+      }
+    },
+    "description": "Texto/ícone de informação sobre surfaces e sobre status/info/subtle (≥ 4,5:1)."
+  },
+  {
+    "token": "status/info/fill",
+    "modes": {
+      "Light": {
+        "hex": "#155DFC"
+      },
+      "Dark": {
+        "hex": "#155DFC"
+      }
+    },
+    "description": "Preenchimento sólido de informação (badge solid, indicador). Não é cor de texto."
+  },
+  {
+    "token": "status/info/on-fill",
+    "modes": {
+      "Light": {
+        "hex": "#FFFFFF"
+      },
+      "Dark": {
+        "hex": "#FFFFFF"
+      }
+    },
+    "description": "Texto/ícone sobre status/info/fill."
+  },
+  {
+    "token": "status/info/subtle",
+    "modes": {
+      "Light": {
+        "hex": "#EFF6FF"
+      },
+      "Dark": {
+        "hex": "#162456"
+      }
+    },
+    "description": "Fundo suave de mensagens de informação (alerts, badges subtle)."
+  },
+  {
+    "token": "status/success/border",
+    "modes": {
+      "Light": {
+        "hex": "#B9F8CF"
+      },
+      "Dark": {
+        "hex": "#016630"
+      }
+    },
+    "description": "Borda de containers de sucesso."
+  },
+  {
+    "token": "status/success/content",
+    "modes": {
+      "Light": {
+        "hex": "#008236"
+      },
+      "Dark": {
+        "hex": "#05DF72"
+      }
+    },
+    "description": "Texto/ícone de sucesso sobre surfaces e sobre status/success/subtle (≥ 4,5:1)."
+  },
+  {
+    "token": "status/success/fill",
+    "modes": {
+      "Light": {
+        "hex": "#008236"
+      },
+      "Dark": {
+        "hex": "#008236"
+      }
+    },
+    "description": "Preenchimento sólido de sucesso (badge solid, indicador). Não é cor de texto."
+  },
+  {
+    "token": "status/success/on-fill",
+    "modes": {
+      "Light": {
+        "hex": "#FFFFFF"
+      },
+      "Dark": {
+        "hex": "#FFFFFF"
+      }
+    },
+    "description": "Texto/ícone sobre status/success/fill."
+  },
+  {
+    "token": "status/success/subtle",
+    "modes": {
+      "Light": {
+        "hex": "#F0FDF4"
+      },
+      "Dark": {
+        "hex": "#032E15"
+      }
+    },
+    "description": "Fundo suave de mensagens de sucesso (alerts, badges subtle)."
+  },
+  {
+    "token": "status/warning/border",
+    "modes": {
+      "Light": {
+        "hex": "#FEE685"
+      },
+      "Dark": {
+        "hex": "#973C00"
+      }
+    },
+    "description": "Borda de containers de atenção."
+  },
+  {
+    "token": "status/warning/content",
+    "modes": {
+      "Light": {
+        "hex": "#BB4D00"
+      },
+      "Dark": {
+        "hex": "#FFB900"
+      }
+    },
+    "description": "Texto/ícone de atenção sobre surfaces e sobre status/warning/subtle (≥ 4,5:1)."
+  },
+  {
+    "token": "status/warning/fill",
+    "modes": {
+      "Light": {
+        "hex": "#E17100"
+      },
+      "Dark": {
+        "hex": "#E17100"
+      }
+    },
+    "description": "Preenchimento sólido de atenção (badge solid, indicador). Não é cor de texto."
+  },
+  {
+    "token": "status/warning/on-fill",
+    "modes": {
+      "Light": {
+        "hex": "#0A0A0A"
+      },
+      "Dark": {
+        "hex": "#0A0A0A"
+      }
+    },
+    "description": "Texto/ícone sobre status/warning/fill."
+  },
+  {
+    "token": "status/warning/subtle",
+    "modes": {
+      "Light": {
+        "hex": "#FFFBEB"
+      },
+      "Dark": {
+        "hex": "#461901"
+      }
+    },
+    "description": "Fundo suave de mensagens de atenção (alerts, badges subtle)."
+  },
+  {
+    "token": "material/glass-bg",
+    "modes": {
+      "Light": {
+        "hex": "#FFFFFF59"
+      },
+      "Dark": {
+        "hex": "#F2F4F614"
+      }
+    },
+    "description": ""
+  },
+  {
+    "token": "material/glass-border",
+    "modes": {
+      "Light": {
+        "hex": "#FFFFFFE5"
+      },
+      "Dark": {
+        "hex": "#F2F4F647"
+      }
+    },
+    "description": ""
+  },
+  {
+    "token": "material/glass-surface",
+    "modes": {
+      "Light": {
+        "hex": "#FFFFFFCC"
+      },
+      "Dark": {
+        "hex": "#141517D6"
+      }
+    },
+    "description": "Superfície translúcida forte (frosted-strong)."
+  },
+  {
+    "token": "material/on-media-bg",
+    "modes": {
+      "Light": {
+        "hex": "#F2F4F6"
+      },
+      "Dark": {
+        "hex": "#F2F4F6"
+      }
+    },
+    "description": ""
+  },
+  {
+    "token": "material/on-media-bg-content",
+    "modes": {
+      "Light": {
+        "hex": "#141517"
+      },
+      "Dark": {
+        "hex": "#141517"
+      }
+    },
+    "description": ""
+  },
+  {
+    "token": "material/on-media-content",
+    "modes": {
+      "Light": {
+        "hex": "#F2F4F6"
+      },
+      "Dark": {
+        "hex": "#F2F4F6"
+      }
+    },
+    "description": ""
+  },
+  {
+    "token": "material/scrim-bg",
+    "modes": {
+      "Light": {
+        "hex": "#14151773"
+      },
+      "Dark": {
+        "hex": "#14151773"
+      }
+    },
+    "description": ""
+  },
+  {
+    "token": "material/scrim-border",
+    "modes": {
+      "Light": {
+        "hex": "#F2F4F629"
+      },
+      "Dark": {
+        "hex": "#F2F4F629"
+      }
+    },
+    "description": ""
+  },
+  {
+    "token": "material/sheen",
+    "modes": {
+      "Light": {
+        "hex": "#FFFFFF2E"
+      },
+      "Dark": {
+        "hex": "#F2F4F659"
+      }
+    },
+    "description": "Brilho de 1px no topo de botões sólidos/degradê (acabamento flat)."
+  },
+  {
+    "token": "material/tint-bg",
+    "modes": {
+      "Light": {
+        "hex": "#A9D5E847"
+      },
+      "Dark": {
+        "hex": "#A9D5E838"
+      }
+    },
+    "description": ""
+  },
+  {
+    "token": "material/tint-border",
+    "modes": {
+      "Light": {
+        "hex": "#D4EFFA73"
+      },
+      "Dark": {
+        "hex": "#D4EFFA59"
+      }
+    },
+    "description": ""
+  },
+  {
+    "token": "brand/content",
+    "modes": {
+      "Light": {
+        "hex": "#007595"
+      },
+      "Dark": {
+        "hex": "#A9D5E8"
+      }
+    },
+    "description": "Texto/ícone na cor de marca (Cyan) sobre superfícies neutras (≥ 4,5:1)."
+  },
+  {
+    "token": "brand/on-primary",
+    "modes": {
+      "Light": {
+        "hex": "#17232C"
+      },
+      "Dark": {
+        "hex": "#17232C"
+      }
+    },
+    "description": "Texto/ícone sobre brand/primary."
+  },
+  {
+    "token": "brand/primary",
+    "modes": {
+      "Light": {
+        "hex": "#A9D5E8"
+      },
+      "Dark": {
+        "hex": "#A9D5E8"
+      }
+    },
+    "description": "Cor de marca principal (Cyan) para destaques de marca, ilustrações e acentos. Ações usam action/accent."
+  },
+  {
+    "token": "chart/1",
+    "modes": {
+      "Light": {
+        "hex": "#00A6F4"
+      },
+      "Dark": {
+        "hex": "#00A6F4"
+      }
+    },
+    "description": "Série 1 de gráficos (Cyan, cor de marca)."
+  },
+  {
+    "token": "chart/2",
+    "modes": {
+      "Light": {
+        "hex": "#8E51FF"
+      },
+      "Dark": {
+        "hex": "#8E51FF"
+      }
+    },
+    "description": "Série 2 de gráficos (Sky, apoio)."
+  },
+  {
+    "token": "chart/3",
+    "modes": {
+      "Light": {
+        "hex": "#00BC7D"
+      },
+      "Dark": {
+        "hex": "#00BC7D"
+      }
+    },
+    "description": "Série 3 de gráficos."
+  },
+  {
+    "token": "chart/4",
+    "modes": {
+      "Light": {
+        "hex": "#FE9A00"
+      },
+      "Dark": {
+        "hex": "#FE9A00"
+      }
+    },
+    "description": "Série 4 de gráficos."
+  },
+  {
+    "token": "chart/5",
+    "modes": {
+      "Light": {
+        "hex": "#007595"
+      },
+      "Dark": {
+        "hex": "#36EFC7"
+      }
+    },
+    "description": "Série 5 de gráficos."
+  },
+  {
+    "token": "chart/6",
+    "modes": {
+      "Light": {
+        "hex": "#DC2626"
+      },
+      "Dark": {
+        "hex": "#FEE575"
+      }
+    },
+    "description": "Série 6 de gráfico."
+  },
+  {
+    "token": "chart/7",
+    "modes": {
+      "Light": {
+        "hex": "#155DFC"
+      },
+      "Dark": {
+        "hex": "#A9D5E8"
+      }
+    },
+    "description": "Série 7 de gráfico."
+  },
+  {
+    "token": "chart/8",
+    "modes": {
+      "Light": {
+        "hex": "#52636F"
+      },
+      "Dark": {
+        "hex": "#C2C8CE"
+      }
+    },
+    "description": "Série 8 de gráfico."
+  },
+  {
+    "token": "focus/halo-danger",
+    "modes": {
+      "Light": {
+        "hex": "#DC262629"
+      },
+      "Dark": {
+        "hex": "#DC26263D"
+      }
+    },
+    "description": "Halo de foco em estado de erro."
+  },
+  {
+    "token": "focus/halo-neutral",
+    "modes": {
+      "Light": {
+        "hex": "#14151717"
+      },
+      "Dark": {
+        "hex": "#F2F4F629"
+      }
+    },
+    "description": "Halo de foco neutro."
+  }
+]

@@ -41,7 +41,7 @@ Aceita `className` (o seu vence), `ref` e props de `div`.
 | `onPageChange` | `(page: number) => void` | | Chamado ao escolher uma página |
 | `range` | `ReactNode` | | Intervalo em mono, ex.: "11–20 de 128" |
 | `type` | `"numbers" \| "simple"` | `"numbers"` | Números ou Anterior/Próxima |
-| `tone` | `"brand" \| "neutral"` | `"brand"` | Página atual em Cyan ou preto/branco |
+| `tone` | `"brand" \| "neutral"` | `"brand"` | Página atual no acento ou neutro invertido |
 | `getHref` | `(page: number) => string` | | URLs reais (SSR/links); sem ele os links usam `#` e `onPageChange` |
 
 ## Acessibilidade

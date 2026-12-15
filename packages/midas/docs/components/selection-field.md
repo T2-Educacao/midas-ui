@@ -49,7 +49,7 @@ Aceita as props de `<div>` (raiz, recebe `ref` e `className`) mais:
 | `control` | `"checkbox" \| "radio" \| "toggle"` | `"checkbox"` | Controle usado (`toggle` = Switch) |
 | `appearance` | `"plain" \| "card"` | `"plain"` | Linha simples ou cartão |
 | `icon` | `ReactNode` | | Ícone Tabler no cartão (tile de 40px) |
-| `tone` | `"brand" \| "neutral"` | `"brand"` | Cyan ou preto/branco |
+| `tone` | `"brand" \| "neutral"` | `"brand"` | Acento ou neutro invertido |
 | `checked` / `defaultChecked` / `onCheckedChange` | | | Estado de checkbox e toggle |
 | `value` | `string` | | Valor do radio (use dentro de `RadioGroup`) |
 | `disabled`, `required`, `name`, `controlId` | | | Repassados ao controle |

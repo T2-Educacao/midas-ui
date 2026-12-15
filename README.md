@@ -24,7 +24,7 @@
 
 O Midas UI é o pacote npm **`@t2-educacao/midas`**: componentes React acessíveis, tokens de design com tema claro e escuro e ícones Tabler, tudo numa única dependência. Um projeto novo da T2 instala **uma vez** e já tem o design system completo, igual em todos os produtos (site, hub, plataforma do aluno).
 
-A fonte da verdade visual é o **Figma do Midas**. Este repositório não substitui a página pública de marca (`design-t2`) nem a skill de design (`design-skill`): ele é o **código** que os projetos instalam.
+A fonte da verdade visual é o **Design System T2 2027** (repositório `T2-Educacao/design`) para cores, tipografia, escalas e ícones, e o **Figma do Midas** para os componentes. O tema escuro é o padrão. Este repositório não substitui a página pública de marca (`design-t2`) nem a skill de design (`design-skill`): ele é o **código** que os projetos instalam.
 
 > Status: **0.x**, publicado no npm como [@t2-educacao/midas](https://www.npmjs.com/package/@t2-educacao/midas). Documentação com exemplos ao vivo em **https://midas.t2.com.br**. Veja o [roadmap](docs/roadmap.md).
 
@@ -114,6 +114,7 @@ As regras completas estão em [`AGENTS.md`](AGENTS.md) e nos guias de [`docs/`](
 |------|-----------|
 | [Decisões de arquitetura](docs/decisoes/0001-arquitetura.md) | Entender por que cada ferramenta foi escolhida |
 | [Tokens e componentes](docs/decisoes/0002-tokens-e-componentes.md) | De onde vêm cores, fontes, ícones e componentes |
+| [Design System T2 2027](docs/decisoes/0004-design-system-t2-2027.md) | Cores, temas (escuro padrão e claro) e botões atuais |
 | [Criar um componente](docs/guias/criar-componente.md) | Antes de adicionar ou alterar componente |
 | [Publicar no npm](docs/guias/publicar-no-npm.md) | Como lançar versão (automático pelo GitHub Actions) |
 | [Publicar o site](docs/guias/publicar-docs.md) | Site de docs na Vercel |

@@ -42,7 +42,7 @@ Aceita todas as props de `<input>` (menos `size`, que virou variante). `type` é
 |---|---|---|---|
 | `size` | `"sm" \| "md" \| "lg"` | `"md"` | Altura 40 / 48 / 56 (`h-control-lg` / `xl` / `2xl`). Texto 16 / 18 / 18 |
 | `appearance` | `"outline" \| "filled" \| "glass"` | `"outline"` | Outline (padrão), Filled (fundo muted, sem borda) e Glass (só sobre imagem/gradiente) |
-| `tone` | `"brand" \| "neutral"` | `"brand"` | Cor do foco: ciano (brand) ou cinza com halo preto/branco (neutral) |
+| `tone` | `"brand" \| "neutral"` | `"brand"` | Cor do foco: acento (brand) ou cinza com halo neutro invertido (neutral) |
 | `shape` | `"rounded" \| "pill"` | `"rounded"` | Raio de controle ou cápsula. Não misture formas na mesma tela |
 | `success` | `boolean` | `false` | Borda de sucesso (`data-success`). Mostre também um texto com `FieldSuccess` |
 | `aria-invalid` | `boolean` | | Estado de erro: borda `status-danger-border` e foco vermelho |
@@ -58,7 +58,7 @@ Observação: SM = 40px, MD = 48px e LG = 56px mudaram em relação à versão a
 |---|---|
 | Default | Borda `border-subtle`, sombra suave |
 | Hover | Automático: borda `border-default` e fundo `field-bg-hover` |
-| Focus | Automático: borda 1px + halo de 4px (ciano; cinza em `tone="neutral"`) |
+| Focus | Automático: borda 1px + halo de 4px (acento; cinza em `tone="neutral"`) |
 | Filled | O campo com valor mantém o visual padrão |
 | Error | `aria-invalid` (e `invalid` no `Field` para o rótulo ficar vermelho) + `FieldError` |
 | Success | `success` + `FieldSuccess` |

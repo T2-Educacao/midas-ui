@@ -67,8 +67,8 @@ const features = [
   },
   {
     icon: IconMoonStars,
-    title: "Claro e escuro",
-    text: "As cores da T2 em tokens. O tema escuro vem de graça, sem escrever dark:.",
+    title: "Escuro e claro",
+    text: "As cores do Design System T2 2027 em tokens. Escuro por padrão, claro com um atributo, sem escrever dark:.",
   },
   {
     icon: IconRobot,
@@ -226,7 +226,7 @@ const showcase: { name: string; href: string; preview: ReactNode }[] = [
   {
     name: "Spinner",
     href: "/docs/components/spinner",
-    preview: <Spinner className="size-6 text-primary" />,
+    preview: <Spinner className="size-6 text-brand-content" />,
   },
 ];
 
@@ -243,15 +243,15 @@ export default function HomePage() {
             href={npmUrl}
             target="_blank"
             rel="noreferrer"
-            className="inline-flex items-center gap-2 rounded-full border border-border bg-card px-3 py-1 text-xs font-medium text-muted-foreground transition-colors hover:border-primary/50 hover:text-foreground"
+            className="inline-flex items-center gap-2 rounded-full border border-border bg-card px-3 py-1 text-xs font-medium text-muted-foreground transition-colors hover:border-selection-border hover:text-foreground"
           >
             <span className="size-1.5 rounded-full bg-success" />
             Disponível no npm · v{midasPackage.version}
           </a>
-          <h1 className="text-5xl font-semibold tracking-tight md:text-6xl">
-            Midas<span className="text-primary">.</span>
+          <h1 className="text-display-md md:text-display-lg">
+            Midas<span className="text-brand-content">.</span>
           </h1>
-          <p className="max-w-xl text-lg text-muted-foreground">
+          <p className="max-w-xl text-body-lg text-muted-foreground">
             Componentes React, tokens e ícones da T2 num único pacote. Instala uma vez e todo
             projeto fica com a mesma cara.
           </p>
@@ -263,7 +263,7 @@ export default function HomePage() {
                 href={npmUrl}
                 target="_blank"
                 rel="noreferrer"
-                className="font-medium text-primary underline-offset-4 hover:underline"
+                className="font-medium text-content-link underline-offset-4 hover:underline"
               >
                 {packageName} no npm
               </a>
@@ -284,10 +284,13 @@ export default function HomePage() {
 
       <section className="mx-auto grid w-full max-w-5xl gap-4 px-4 py-16 sm:grid-cols-2 lg:grid-cols-4">
         {features.map(({ icon: Icon, title, text }) => (
-          <div key={title} className="rounded-xl border border-border bg-card p-6">
-            <Icon size={24} className="text-primary" />
-            <h2 className="mt-4 font-semibold">{title}</h2>
-            <p className="mt-1 text-sm text-muted-foreground">{text}</p>
+          <div
+            key={title}
+            className="rounded-container border border-border-subtle bg-card p-5 shadow-elevation-card"
+          >
+            <Icon size={24} className="text-brand-content" />
+            <h2 className="mt-4 text-heading-sm">{title}</h2>
+            <p className="mt-1 text-body-sm text-muted-foreground">{text}</p>
           </div>
         ))}
       </section>
@@ -295,7 +298,7 @@ export default function HomePage() {
       <section className="mx-auto w-full max-w-5xl px-4 pb-24">
         <div className="flex items-end justify-between gap-4">
           <div>
-            <h2 className="text-2xl font-semibold tracking-tight">Componentes</h2>
+            <h2 className="text-heading-lg">Componentes</h2>
             <p className="mt-1 text-muted-foreground">
               Iguais ao Figma do Midas, com variantes, tamanhos e estados.
             </p>
@@ -310,7 +313,7 @@ export default function HomePage() {
           {showcase.map(({ name, href, preview }) => (
             <div
               key={name}
-              className="group flex flex-col overflow-hidden rounded-xl border border-border bg-card transition-colors hover:border-primary/50"
+              className="group flex flex-col overflow-hidden rounded-container border border-border-subtle bg-card transition-colors hover:border-selection-border"
             >
               <div className="flex h-36 flex-wrap items-center justify-center gap-2 bg-background p-4">
                 {preview}
@@ -320,7 +323,7 @@ export default function HomePage() {
                 className="flex items-center justify-between border-t border-border px-4 py-3 text-sm font-medium"
               >
                 {name}
-                <IconArrowRight className="text-muted-foreground transition-transform group-hover:translate-x-0.5 group-hover:text-primary" />
+                <IconArrowRight className="text-muted-foreground transition-transform group-hover:translate-x-0.5 group-hover:text-brand-content" />
               </Link>
             </div>
           ))}

@@ -15,7 +15,7 @@ describe("Quote", () => {
     const figure = container.querySelector("figure");
     expect(figure).toHaveAttribute("data-slot", "quote");
     expect(figure?.className).toContain("extra");
-    expect(figure?.className).toContain("border-s-action-accent-bg");
+    expect(figure?.className).toContain("border-s-selection-border");
     expect(ref.current).toBe(figure);
     expect(screen.getByText(/Estudar 25 minutos/).tagName).toBe("BLOCKQUOTE");
     expect(screen.getByText("Ana Lima")).toBeInTheDocument();

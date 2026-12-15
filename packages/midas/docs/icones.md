@@ -44,7 +44,7 @@ O traço usa `currentColor`: o ícone herda a cor do texto do elemento pai. Os m
 | Default | `text-foreground` (ou nada: herda) |
 | Muted | `text-muted-foreground` |
 | On primary | `text-primary-foreground` |
-| Selected | `text-primary` |
+| Selected | `text-brand-content` (acento no escuro, ciano escuro no claro) |
 
 ```tsx
 <IconSearch className="text-muted-foreground" />

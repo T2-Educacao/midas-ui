@@ -12,7 +12,7 @@ export default function QuoteTipos() {
         author="Mariana Ribeiro"
         authorRole="Gerente de relacionamento"
       >
-        Fiz a CPA-20 trabalhando o dia inteiro. O plano de estudos se ajustou à minha agenda.
+        Fiz a C-Pro R trabalhando o dia inteiro. O plano de estudos se ajustou à minha agenda.
       </Quote>
       <Quote type="tip" label="DICA DA PROFESSORA" author="Ana Lima" authorRole="Aula 05 · 06:42">
         Na prova, come-cotas aparece sempre junto de fundos de longo prazo.

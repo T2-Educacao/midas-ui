@@ -30,7 +30,7 @@ Pronto. O `theme.css`:
 
 - registra os tokens do Midas no Tailwind do projeto, então `bg-primary`, `text-muted-foreground`, `rounded-lg` etc. funcionam também no **seu** código;
 - avisa o Tailwind para escanear os componentes do Midas (via `@source`), gerando só as classes usadas;
-- define a variante `dark:` ligada à classe `.dark` e aos atributos `data-theme="dark"` e `data-theme="dark-blue"`.
+- define a variante `dark:` ligada ao escuro: página sem tema, classe `.dark` ou `data-theme="dark"` (o antigo `data-theme="dark-blue"` também conta como escuro).
 
 ### Caminho B: Tailwind CSS v3
 
@@ -83,17 +83,17 @@ export default function RootLayout({ children }: { children: React.ReactNode }) 
 
 Sem `next/font` (ex.: hub em Pages Router), o Midas tenta as fontes `"Geist"` e `"JetBrains Mono"` instaladas ou carregadas pelo projeto.
 
-## 4. Temas escuros (opcional)
+## 4. Tema claro (opcional)
 
-O padrão é **Light**. Para **Dark**, adicione a classe `dark` (ou `data-theme="dark"`) no `<html>`; para **Dark Blue**, `data-theme="dark-blue"`. Com [`next-themes`](https://github.com/pacocoursey/next-themes), use o atributo `data-theme` para ter os três:
+O padrão é o **escuro** do Design System T2 2027: sem nada no `<html>` a página já sai grafite com acento `#A9D5E8`. Para o **claro**, adicione a classe `light` (ou `data-theme="light"`) no `<html>`. Com [`next-themes`](https://github.com/pacocoursey/next-themes), use o atributo `data-theme`:
 
 ```tsx
-<ThemeProvider attribute="data-theme" themes={["light", "dark", "dark-blue"]} defaultTheme="system">
+<ThemeProvider attribute="data-theme" themes={["dark", "light"]} defaultTheme="dark">
   {children}
 </ThemeProvider>
 ```
 
-Com `attribute="class"` só Light e Dark funcionam. Detalhes em [Tema e tokens](./tema.md).
+Com `attribute="class"` também funciona (`.dark` e `.light`). Não existe mais tema azul: um valor salvo como `dark-blue` mostra o escuro. Detalhes em [Tema e tokens](./tema.md).
 
 ## 5. Use
 

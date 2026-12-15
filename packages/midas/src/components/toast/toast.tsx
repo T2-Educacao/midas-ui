@@ -22,7 +22,7 @@ const styleClasses: Record<ToastStyle, string> = {
   subtle: "border-border-default bg-surface-muted text-content-primary",
   surface: "border-border-default bg-surface-default text-content-primary shadow-elevation-overlay",
   inverse:
-    "border-action-primary-bg-hover bg-action-primary-bg text-action-primary-content shadow-elevation-overlay",
+    "border-action-neutral-bg-hover bg-action-neutral-bg text-action-neutral-content shadow-elevation-overlay",
   glass: "material-glass border text-content-primary shadow-elevation-overlay",
 };
 
@@ -79,7 +79,7 @@ export function Toaster({
             "[&_[data-icon]]:bg-status-warning-subtle [&_[data-icon]]:text-status-warning-content",
           error:
             "[&_[data-icon]]:bg-status-danger-subtle [&_[data-icon]]:text-status-danger-content",
-          loading: "[&_[data-icon]]:bg-surface-canvas [&_[data-icon]]:text-action-accent-bg",
+          loading: "[&_[data-icon]]:bg-surface-canvas [&_[data-icon]]:text-brand-content",
           ...toastOptions?.classNames,
         },
       }}

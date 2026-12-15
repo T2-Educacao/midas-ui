@@ -54,7 +54,7 @@ import {
     <SelectGroup>
       <SelectLabel>Bancárias</SelectLabel>
       <SelectItem value="cpa">CPA</SelectItem>
-      <SelectItem value="cpro-r">CPRO-R</SelectItem>
+      <SelectItem value="cpro-r">C-Pro R</SelectItem>
     </SelectGroup>
     <SelectSeparator />
     <SelectGroup>

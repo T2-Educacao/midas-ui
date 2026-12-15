@@ -23,7 +23,7 @@ export const quoteVariants = cva("relative m-0 flex flex-col gap-3", {
     },
   },
   compoundVariants: [
-    { type: ["blockquote", "citation"], tone: "brand", className: "border-s-action-accent-bg" },
+    { type: ["blockquote", "citation"], tone: "brand", className: "border-s-selection-border" },
     { type: ["blockquote", "citation"], tone: "neutral", className: "border-s-border-strong" },
     {
       type: "tip",

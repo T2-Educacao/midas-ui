@@ -37,7 +37,7 @@ Sem `onRemove`, o Chip é só uma etiqueta e não renderiza o botão.
 ## Exemplos
 
 ```tsx
-const [tags, setTags] = React.useState(["CPA", "CEA", "CFP"]);
+const [tags, setTags] = React.useState(["CPA", "C-Pro I", "CFP®"]);
 
 <div className="flex flex-wrap gap-2">
   {tags.map((tag) => (

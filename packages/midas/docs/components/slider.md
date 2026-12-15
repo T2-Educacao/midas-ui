@@ -1,6 +1,6 @@
 ---
 title: "Slider"
-description: "Slider (Radix) do Midas: trilho de 4px, preenchimento ciano (brand) ou preto/branco (neutral), thumb de 20px com área de toque de 40px, foco com borda + halo. Valor único ou intervalo, passos, vertical, desabilitado."
+description: "Slider (Radix) do Midas: trilho de 4px, preenchimento acento (brand) ou neutro invertido (neutral), thumb de 20px com área de toque de 40px, foco com borda + halo. Valor único ou intervalo, passos, vertical, desabilitado."
 ---
 
 ```tsx
@@ -66,7 +66,7 @@ const [volume, setVolume] = React.useState([50]);
 
 | Prop | Tipo | Padrão | Descrição |
 |---|---|---|---|
-| `tone` | `"brand" \| "neutral"` | `"brand"` | Preenchimento e foco ciano ou neutro |
+| `tone` | `"brand" \| "neutral"` | `"brand"` | Preenchimento e foco no acento ou neutro |
 
 Tipos: Single (`defaultValue={[45]}`), Range (`defaultValue={[10, 40]}`), Steps (`step={1}` com marcas feitas por você) e Input (combine com um [Input](./input.md) `type="number"` no mesmo valor).
 
